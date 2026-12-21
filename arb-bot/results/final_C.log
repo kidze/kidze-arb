@@ -1,0 +1,25 @@
+frozen: {'venues': [0, 1, 3], 'look': 18, 'enter': 0.4, 'exit': 0.0, 'hold': 3.0, 'k': 4, 'lev': 1.5, 'trim': 1.5, 'im': 0.25}
+2025 (used for choosing)              16.0%/yr  worst drop   -2.2%  trades  107  win  53%  funding   32.6  gap   -4.8  fees   -5.9  slippage   -4.2  liquidations 0  one-side size 0.47x
+TEST WINDOW                          -29.9%/yr  worst drop  -33.8%  trades   87  win  45%  funding   17.5  gap  -37.2  fees   -3.9  slippage   -2.7  liquidations 2  one-side size 0.30x
+test, slippage doubled               -32.4%/yr  worst drop  -34.1%  trades   87  win  38%  funding   17.3  gap  -37.0  fees   -3.9  slippage   -5.3  liquidations 2  one-side size 0.30x
+test, every order 4h late            -30.1%/yr  worst drop  -34.8%  trades   87  win  49%  funding   15.9  gap  -35.8  fees   -3.9  slippage   -2.7  liquidations 2  one-side size 0.30x
+for information: patient orders      -30.3%/yr  worst drop  -34.3%  trades  123  win  44%  funding   16.3  gap  -37.8  fees   -3.3  slippage   -2.4  liquidations 2  one-side size 0.44x
+test without WTI, ARC, INIT          -35.3%/yr  worst drop  -35.6%  trades   79  win  39%  funding   10.9  gap  -36.7  fees   -3.6  slippage   -2.4  liquidations 2  one-side size 0.27x
+neighbours, %/yr (liquidations): {'look=12': '-34.8 (2)', 'enter=0.2': '-29.4 (2)', 'hold=5.0': '-35.5 (2)', 'k=6': '4.9 (0)', 'lev=1.0': '5.1 (0)', 'lev=2.0': '-39.1 (2)', 'trim=1.25': '-22.0 (2)', 'trim=none': '-29.9 (2)', 'im=0.4': '-29.7 (2)'}
+by month %: [0.3, -30.3, 0.6, 2.4, -0.3, 0.0, -0.5, 1.1, -0.9, -1.3, -0.6, 1.0]
+best coins $ {'WTI': 286.0, 'ARC': 204.0, 'INIT': 62.0, 'KAITO': 60.0, 'DASH': 52.0} worst $ {'XAG': -37.0, 'IP': -49.0, 'SKR': -65.0, 'UNITREE': -77.0, 'BERA': -3251.0}
+        n     pnl  funding     gap
+pair                              
+BY>LT  21   240.0    397.0   -49.0
+LT>BY  12   185.0    263.0   -13.0
+HL>LT   6    77.0    125.0   -28.0
+HL>BY  17    74.0    269.0   -36.0
+LT>HL   5    26.0     87.0   -45.0
+BY>HL  26 -3317.0    557.0 -3434.0
+
+PASS MARK
+   MISS 1. 20% a year
+   MISS 2. 10% with slippage doubled and with 4h delay
+   MISS 3. no liquidation in 2025 or the test window
+   MISS 4. positive without its best 3 coins
+   MISS 5. all neighbours positive

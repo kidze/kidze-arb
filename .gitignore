@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# the running paper book and its logs change every minute; finished runs are kept under arb-bot/results/paper_runs
+arb-bot/book/
+arb-bot/logs/
+.worktrees/
+# a key never belongs in git
+key.txt
+*.key
+.env

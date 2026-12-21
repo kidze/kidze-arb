@@ -1,0 +1,14 @@
+2026 with real costs, all 972 settings per set:
+  LT+AS      median   1.3 | best that was never liquidated   5.6 | share of settings at 20% or more 0.0% | positive 95%
+  LT+AS+BY   median -23.3 | best that was never liquidated  27.8 | share of settings at 20% or more 0.6% | positive 12%
+  LT+AS+BN   median -26.3 | best that was never liquidated  28.6 | share of settings at 20% or more 4.2% | positive 19%
+  LT+BY      median   5.0 | best that was never liquidated  11.1 | share of settings at 20% or more 0.0% | positive 100%
+  LT+BN      median   1.7 | best that was never liquidated   6.3 | share of settings at 20% or more 0.0% | positive 91%
+  AS+BN      median -22.4 | best that was never liquidated  30.0 | share of settings at 20% or more 2.8% | positive 26%
+2026 if trading were completely FREE (no fees, no slippage):
+  LT+AS      median   9.9 | best that was never liquidated  23.0 | liquidated in 0% of settings
+  LT+AS+BY   median  -4.4 | best that was never liquidated  51.7 | liquidated in 71% of settings
+  LT+AS+BN   median -13.6 | best that was never liquidated  38.7 | liquidated in 79% of settings
+  LT+BY      median  16.6 | best that was never liquidated  32.9 | liquidated in 0% of settings
+  LT+BN      median  11.1 | best that was never liquidated  25.1 | liquidated in 0% of settings
+  AS+BN      median -39.3 | best that was never liquidated  42.9 | liquidated in 81% of settings

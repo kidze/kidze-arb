@@ -1,0 +1,33 @@
+### research/wide2_left_out.py
+2025 | LEFT OUT by the test: 1226 coin days | with a trade 2% away from the price 0.6 s earlier: 0 coin days (0 trades) | 2.1 s earlier: 0 coin days (0 trades) | largest such move on a left-out day: 1.67%
+2025 | used by the test (a trade 1.5% from the median): 441 coin days | with a trade 2% away from the price 0.6 s earlier: 138 coin days (7863 trades) | 2.1 s earlier: 160 coin days (11181 trades) | largest such move on a left-out day: 17.32%
+2026 | LEFT OUT by the test: 1023 coin days | with a trade 2% away from the price 0.6 s earlier: 0 coin days (0 trades) | 2.1 s earlier: 0 coin days (0 trades) | largest such move on a left-out day: 1.66%
+2026 | used by the test (a trade 1.5% from the median): 476 coin days | with a trade 2% away from the price 0.6 s earlier: 122 coin days (5714 trades) | 2.1 s earlier: 143 coin days (10737 trades) | largest such move on a left-out day: 17.00%
+       day    sym    far  max0.6  max2.1  n0.6  n2.1
+2025-06-01    NOT 0.0098  0.0119  0.0167     0     0
+2026-04-01 PENDLE 0.0100  0.0110  0.0166     0     0
+2025-12-01     0G 0.0148  0.0155  0.0165     0     0
+2025-07-01  PENGU 0.0121  0.0116  0.0158     0     0
+2026-08-01    XPL 0.0133  0.0149  0.0149     0     0
+2025-11-01  HMSTR 0.0147  0.0147  0.0147     0     0
+2026-01-01   PNUT 0.0147  0.0147  0.0147     0     0
+2026-03-01   ALGO 0.0146  0.0146  0.0146     0     0
+
+### research/wide2_calm_fills.py
+2026, frozen setting, as planned: 62 fills, of which 4 with Hyperliquid calm: $76 together, +18.9 each, 0.0086 per coin day with full data | if the 1023 left-out coin days had them at the same rate: 8.8 more fills, $+167 in 12 days
+       day   coin  side    X       usd    away    dev    secs     pnl        u
+2026-12-01 RESOLV     1 0.03 2000.0000  0.0199 0.0138  33.534 -0.0152 -30.3970
+2026-09-01   PURR    -1 0.03   71.0205  0.0228 0.0021 350.481  0.0049   0.3474
+2026-11-01    XPL     1 0.03 2000.0000  0.0201 0.0093   3.899  0.0151  30.1062
+2026-12-01 RESOLV    -1 0.05  617.8186 -0.0103 0.0009 168.385  0.1224  75.6101
+2025, frozen setting, 1 s, slippage 0.15%: 105 fills, of which 1 with Hyperliquid calm: $163 together, +163.1 each, 0.0024 per coin day with full data | if the 1226 left-out coin days had them at the same rate: 2.9 more fills, $+475 in 12 days
+       day coin  side    X    usd   away    dev    secs    pnl        u
+2025-11-01   ZK     1 0.05 2000.0 0.0523 0.0112 299.039 0.0815 163.0729
+2025, frozen setting, everything slow (2 s, : 114 fills, of which 2 with Hyperliquid calm: $192 together, +96.1 each, 0.0048 per coin day with full data | if the 1226 left-out coin days had them at the same rate: 5.8 more fills, $+560 in 12 days
+       day coin  side    X       usd   away    dev    secs    pnl        u
+2025-10-01   0G     1 0.03  250.0179 0.0155 0.0097 647.039 0.1211  30.2841
+2025-11-01   ZK     1 0.05 2000.0000 0.0523 0.0112 299.039 0.0810 161.9891
+2025, frozen setting, as planned (orders fol: 99 fills, of which 2 with Hyperliquid calm: $131 together, +65.7 each, 0.0048 per coin day with full data | if the 1226 left-out coin days had them at the same rate: 5.8 more fills, $+383 in 12 days
+       day coin  side    X       usd   away    dev    secs     pnl        u
+2025-04-01 COMP     1 0.05  509.0044 0.0427 0.0134 140.484 -0.0642 -32.6842
+2025-11-01   ZK     1 0.05 2000.0000 0.0523 0.0112 299.039  0.0821 164.1567

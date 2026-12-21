@@ -1,0 +1,21 @@
+coins {'2026-09-01': 53, '2026-10-01': 59, '2026-11-01': 54, '2026-12-01': 40}
+tonight's      real delays                    $ per day [-525.69, -545.85, -435.55, -487.55] mean -498.66 | at middle prices -264.55 | fills 10823 traded $  902,689 | order moves 2,557,054 cost $815.66, most in a minute 2,225 | cash needed $ 31,169 | -585.1%/yr after the server
+tonight's      every delay 0.1 s longer       $ per day [-573.99, -576.33, -442.53, -526.76] mean -529.90 | at middle prices -298.79 | fills 11146 traded $  934,147 | order moves 2,557,054 cost $799.93, most in a minute 2,211 | cash needed $ 29,723 | -652.0%/yr after the server
+tonight's      info: hedge after 0.2 s        $ per day [-25.45, -111.11, -93.24, 101.99] mean  -31.95 | at middle prices  202.15 | fills 10823 traded $  902,689 | order moves 2,557,054 cost $815.66, most in a minute 2,225 | cash needed $ 31,169 |  -38.6%/yr after the server
+tonight's      info: hedge after 0.38 s, free $ per day [-321.14, -332.23, -298.15, -196.01] mean -286.88 | at middle prices  -52.78 | fills 10823 traded $  902,689 | order moves 2,557,054 cost $815.66, most in a minute 2,225 | cash needed $ 31,169 | -337.1%/yr after the server
+tonight's      info: up to $3,000 a coin      $ per day [-664.28, -655.13, -685.0, -768.23] mean -693.16 | at middle prices -492.25 | fills 13612 traded $1,453,029 | order moves 2,557,054 cost $540.49, most in a minute 2,225 | cash needed $ 67,741 | -374.0%/yr after the server
+tonight's      info: own fills known at once  $ per day [-525.19, -545.47, -437.51, -485.64] mean -498.45 | at middle prices -264.35 | fills 10823 traded $  902,689 | order moves 2,557,054 cost $815.66, most in a minute 2,225 | cash needed $ 31,169 | -584.9%/yr after the server
+   best coins {'VIRTUAL': 0.33, 'HBAR': 1.53, 'CASHCAT': 3.1, 'XTEN': 49.7} worst {'XPL': -225.48, 'TRUMP': -179.39, 'WLFI': -106.49, 'SKR': -75.47} | without the best coin $ -511.08 a day
+   MISS 1. at least 20% a year after the server
+   MISS 2. money on at least three of four days
+   MISS 3. still positive with delays 0.1 s longer
+archive's      real delays                    $ per day [13.2, -6.68, -22.3, 68.04] mean   13.06 | at middle prices   20.69 | fills   767 traded $   73,488 | order moves    77,820 cost $  0.74, most in a minute 125 | cash needed $  9,115 |   48.3%/yr after the server
+archive's      every delay 0.1 s longer       $ per day [-0.06, -15.48, -32.25, 44.08] mean   -0.93 | at middle prices    6.74 | fills   855 traded $   80,299 | order moves    77,820 cost $  0.27, most in a minute 127 | cash needed $  9,760 |   -7.2%/yr after the server
+archive's      info: hedge after 0.2 s        $ per day [54.01, 30.18, 7.15, 114.6] mean   51.49 | at middle prices   59.11 | fills   767 traded $   73,488 | order moves    77,820 cost $  0.74, most in a minute 125 | cash needed $  9,115 |  202.2%/yr after the server
+archive's      info: hedge after 0.38 s, free $ per day [37.07, 11.3, -20.54, 91.83] mean   29.91 | at middle prices   40.24 | fills  1077 traded $  109,024 | order moves    77,690 cost $  0.00, most in a minute 123 | cash needed $ 12,082 |   87.4%/yr after the server
+archive's      info: up to $3,000 a coin      $ per day [1.65, -30.54, -70.5, 43.16] mean  -14.05 | at middle prices   -0.42 | fills   860 traded $  109,577 | order moves    77,820 cost $  0.00, most in a minute 125 | cash needed $ 19,701 |  -27.9%/yr after the server
+archive's      info: own fills known at once  $ per day [19.45, -5.0, -18.72, 68.46] mean   16.05 | at middle prices   23.67 | fills   767 traded $   73,488 | order moves    77,820 cost $  0.74, most in a minute 125 | cash needed $  9,115 |   60.3%/yr after the server
+   best coins {'TRUMP': 2.87, 'LIT': 12.12, 'CASHCAT': 34.13, 'XTEN': 77.73} worst {'XPL': -26.21, 'SKR': -9.84, 'PONS': -9.78, 'MON': -6.24} | without the best coin $ -6.37 a day
+   PASS 1. at least 20% a year after the server
+   MISS 2. money on at least three of four days
+   MISS 3. still positive with delays 0.1 s longer

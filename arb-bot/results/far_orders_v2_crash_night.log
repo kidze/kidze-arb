@@ -1,0 +1,19 @@
+133 coins, 10 October 2025, no hedge, $2,000 an order, cash for five positions
+
+{"X": 0.03, "near": 0.005, "far": 0.005}
+  as planned: orders follow after 0.5 s, out after 1 s bad fills  6355, median +0.4%, worst single $  -482 | no brake: fills 2374, result $   13723, lowest $   -2998 | brake $200/hour, $500/day: fills  101, result $    -533, lowest $    -533 |
+  slow: 1 s and 3 s, slippage 0.3%                     bad fills  6646, median +0.2%, worst single $  -554 | no brake: fills 2060, result $    9177, lowest $   -7366 | brake $200/hour, $500/day: fills   59, result $    -498, lowest $    -546 |
+  very slow: 2 s and 5 s, slippage 0.5%                bad fills  7230, median -0.4%, worst single $  -683 | no brake: fills 1895, result $   -9696, lowest $  -14836 | brake $200/hour, $500/day: fills   14, result $    -584, lowest $    -584 |
+  exchange nearly down: 5 s and 10 s, slippage 1%      bad fills  8162, median -1.3%, worst single $ -1054 | no brake: fills 1574, result $  -28678, lowest $  -29078 | brake $200/hour, $500/day: fills   13, result $    -579, lowest $    -579 |
+
+{"X": 0.03, "near": 0.01, "far": 0.005}
+  as planned: orders follow after 0.5 s, out after 1 s bad fills  7102, median +0.4%, worst single $  -491 | no brake: fills 2536, result $   15277, lowest $   -2355 | brake $200/hour, $500/day: fills  136, result $    -534, lowest $    -534 |
+  slow: 1 s and 3 s, slippage 0.3%                     bad fills  7402, median +0.1%, worst single $  -554 | no brake: fills 2196, result $    3944, lowest $   -9331 | brake $200/hour, $500/day: fills   45, result $    -485, lowest $    -516 |
+  very slow: 2 s and 5 s, slippage 0.5%                bad fills  8143, median -0.4%, worst single $  -704 | no brake: fills 2033, result $  -13966, lowest $  -19574 | brake $200/hour, $500/day: fills   15, result $    -572, lowest $    -572 |
+  exchange nearly down: 5 s and 10 s, slippage 1%      bad fills  8958, median -1.3%, worst single $ -1054 | no brake: fills 1675, result $  -28894, lowest $  -29122 | brake $200/hour, $500/day: fills   19, result $    -501, lowest $    -508 |
+
+{"X": 0.03, "near": 0.01, "far": 0.005, "layers": [{}, {"X": 0.05, "near": 0.01, "far": 0.02}]}
+  as planned: orders follow after 0.5 s, out after 1 s bad fills  8901, median +0.5%, worst single $  -491 | no brake: fills 2651, result $   23202, lowest $   -2032 | brake $200/hour, $500/day: fills  144, result $    -457, lowest $    -528 |
+  slow: 1 s and 3 s, slippage 0.3%                     bad fills  9402, median +0.2%, worst single $  -598 | no brake: fills 2294, result $    4611, lowest $  -11426 | brake $200/hour, $500/day: fills   54, result $    -679, lowest $    -680 |
+  very slow: 2 s and 5 s, slippage 0.5%                bad fills 10500, median -0.4%, worst single $  -756 | no brake: fills 2108, result $   -5948, lowest $  -13771 | brake $200/hour, $500/day: fills   15, result $    -583, lowest $    -583 |
+  exchange nearly down: 5 s and 10 s, slippage 1%      bad fills 11994, median -1.3%, worst single $ -1054 | no brake: fills 1726, result $  -27126, lowest $  -27647 | brake $200/hour, $500/day: fills   10, result $    -676, lowest $    -676 |

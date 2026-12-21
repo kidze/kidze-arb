@@ -1,0 +1,50 @@
+### every day, 15-minute candles, certain fills only
+usual ratio from 15 minutes, 52.1 days: 29 certain fills (0.6 a day), won 97%, $1498 = $28.7 a day | without the best coin $1337, without the best day $1286 | worst day $49 | not back within a day: 2 | deepest paper loss of one position -57.3%
+usual ratio from 30 minutes, 52.1 days: 30 certain fills (0.6 a day), won 97%, $1073 = $20.6 a day | without the best coin $907, without the best day $836 | worst day $-585 | not back within a day: 2 | deepest paper loss of one position -56.4%
+usual ratio from 60 minutes, 52.1 days: 34 certain fills (0.7 a day), won 97%, $1495 = $28.7 a day | without the best coin $1337, without the best day $1282 | worst day $-117 | not back within a day: 2 | deepest paper loss of one position -47.0%
+when     11     12
+size    9.0   21.0
+sum   502.0  572.0
+       when  coin  side    usd  hours  back  worst  ratio      pnl
+12-08 17:15  ZETA    -1 2000.0   24.0 False -0.564  0.718 -693.116
+12-17 17:15   STX    -1 2000.0    0.0  True  0.029  1.001   49.951
+12-04 22:45 ETHFI     1 2000.0    0.0  True  0.027  1.000   51.093
+12-03 14:00   XPL    -1 2000.0    0.0  True  0.029  0.999   51.667
+12-04 22:45   LIT     1 2000.0    0.0  True  0.028  0.999   51.776
+12-04 22:45   ZRO     1 2000.0    0.0  True  0.028  1.001   51.804
+12-05 13:45  COMP     1 2000.0    0.0  True  0.028  1.003   51.947
+12-01 11:45   STX    -1 2000.0    0.0  True  0.030  1.002   52.026
+12-05 17:15  COMP    -1 2000.0    0.0  True  0.030  1.000   52.335
+12-08 18:15  ZETA     1 2000.0    0.0  True  0.028  0.912   52.650
+12-03 09:30 ETHFI     1 2000.0    0.0  True  0.031  1.000   58.291
+11-14 20:45    AR     1 2000.0    0.0  True  0.032  0.999   60.325
+12-05 01:15  COMP    -1 2000.0    1.5  True  0.003  0.991   61.614
+12-09 09:15  ZETA     1 2000.0   24.0 False  0.040  0.911  236.774
+coins coin   ZETA   XPL   LIT   ZRO  WLFI  CASHCAT  RUNE   APE    CC  STRK  ALGO  AERO   UNI  kLUNC   SKY  CHIP  PENGU   ETC    AR  ETHFI    STX   COMP
+size    4.0   1.0   1.0   1.0   1.0      1.0   1.0   1.0   1.0   1.0   1.0   1.0   1.0    1.0   1.0   1.0    1.0   1.0   1.0    2.0    3.0    3.0
+sum  -348.0  52.0  52.0  52.0  53.0     53.0  53.0  54.0  54.0  54.0  55.0  56.0  56.0   56.0  57.0  57.0   57.0  58.0  60.0  109.0  158.0  166.0
+### every day, 5-minute candles, certain fills only
+usual ratio from 10 minutes, 17.4 days: 23 certain fills (1.3 a day), won 96%, $251 = $14.5 a day | without the best coin $101, without the best day $42 | worst day $-570 | not back within a day: 2 | deepest paper loss of one position -53.7%
+usual ratio from 15 minutes, 17.4 days: 23 certain fills (1.3 a day), won 96%, $402 = $23.1 a day | without the best coin $197, without the best day $138 | worst day $-497 | not back within a day: 1 | deepest paper loss of one position -49.4%
+usual ratio from 30 minutes, 17.4 days: 25 certain fills (1.4 a day), won 92%, $981 = $56.5 a day | without the best coin $740, without the best day $710 | worst day $49 | not back within a day: 2 | deepest paper loss of one position -49.9%
+when     12
+size   23.0
+sum   402.0
+       when  coin  side      usd  hours  back  worst  ratio      pnl
+12-09 01:45  ZETA    -1 2000.000 24.000 False -0.494  0.763 -542.397
+12-09 00:15  ZETA    -1   12.002  1.417  True -0.263  0.739    0.333
+12-09 04:45  ZETA     1  180.371  4.750  True -0.106  0.939    4.700
+12-08 20:55  ZETA    -1  305.621  3.083  True -0.110  0.714    9.397
+12-08 17:40  ZETA     1  815.189  0.083  True -0.081  0.722   26.482
+12-08 18:40  ZETA     1  890.384  7.083  True -0.207  0.910   26.808
+12-09 01:55  ZETA     1 1444.350  2.333  True -0.110  0.821   40.138
+12-05 01:05  COMP    -1 2000.000  0.083  True  0.024  0.992   46.154
+12-08 17:20  ZETA    -1 1596.500  3.167  True -0.386  0.711   47.035
+12-04 22:45 ETHFI     1 2000.000  0.000  True  0.027  1.000   49.597
+12-04 22:45  CHIP     1 2000.000  0.000  True  0.029  0.998   54.198
+12-05 01:20  COMP    -1 2000.000  0.750  True  0.010  0.998   54.454
+12-08 15:25  ZETA    -1 2000.000  0.000  True  0.033  0.936   57.924
+12-05 02:50  AERO     1 2000.000  0.000  True  0.031  0.999   59.126
+coins coin   ZETA  ETHFI   STX  STRK   APE   LIT    CC   ZRO  ALGO  CHIP  AERO   COMP
+size    9.0    1.0   1.0   1.0   1.0   1.0   1.0   1.0   1.0   1.0   1.0    4.0
+sum  -330.0   50.0  51.0  51.0  51.0  52.0  52.0  53.0  54.0  54.0  59.0  204.0

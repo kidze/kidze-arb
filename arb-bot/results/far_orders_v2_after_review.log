@@ -1,0 +1,47 @@
+### Checks made after the independent review (2026-12-21 05:38)
+
+### research/wide2_final_table.py: the figure that counts
+
+2025: 12 days, $10,000 | requests a day: per-second count 22,901, with the engine's ratio x1.31: 30,054 | that costs the simulator's result $24 more than it had booked ($24)
+speed     simulator, net  engine: fills  with a book  without (kind)  requests  server  engine, net   COUNTS   a day   won  worst day  without best day
+planned            3,714            100        4,122            +276       -35     -12        4,075    3,714     310   91%         -5             3,193
+1s                 3,217            100        3,465            +228       -38     -12        3,415    3,217     268   89%       -647             2,536
+slow               3,218            115        3,610            +208       -31     -12        3,567    3,218     268   89%       -265             2,809
+
+2026: 12 days, $10,000 | requests a day: per-second count 16,888, with the engine's ratio x1.22: 20,608 | that costs the simulator's result $14 more than it had booked ($35)
+speed     simulator, net  engine: fills  with a book  without (kind)  requests  server  engine, net   COUNTS   a day   won  worst day  without best day
+planned            1,613             69        1,696            +189       -37     -12        1,647    1,613     134   79%         -8             1,317
+1s                 1,268             91        1,410            +154       -29     -12        1,369    1,268     106   68%        -13             1,062
+slow                 758             97          628            +157       -23     -12          593      593      49   65%       -173               327
+
+### research/wide2_requests.py
+2025, 11 days with a fill: 396 replayed coin days: per-second count 132,839, the engine sent 174,332 = x1.31 | 1139 calm coin days: per-second count 124,524
+   requests a day: per-second count 23,397 | engine on the replayed coin days + per-second count on the calm ones 27,169 | the engine's ratio on all 30,705 | at $0.0005 each, before the free ones (one per dollar traded): $13.6 to $15.4 a day
+2026, 12 days with a fill: 464 replayed coin days: per-second count 115,222, the engine sent 140,601 = x1.22 | 1035 calm coin days: per-second count 87,439
+   requests a day: per-second count 16,888 | engine on the replayed coin days + per-second count on the calm ones 19,003 | the engine's ratio on all 20,608 | at $0.0005 each, before the free ones (one per dollar traded): $9.5 to $10.3 a day
+
+### research/wide2_reference.py
+Bybit lists 945 perpetual contracts today
+
+v2_final_2025_1.parquet
+                                                     fills  dollars
+ref                                                                
+not on Bybit today (delisted since, or never there)      6    262.0
+on Bybit that day                                       88   3512.0
+                       fills  dollars
+day        coin                      
+2025-01-01 AI16Z           2    111.7
+2025-05-01 FXS             1     51.7
+2025-07-01 AI16Z           1     39.6
+2025-08-01 LAUNCHCOIN      1     35.8
+2025-09-01 LAUNCHCOIN      1     23.5
+
+v2_final_2026_2.parquet
+                                                     fills  dollars
+ref                                                                
+not on Bybit today (delisted since, or never there)      4     11.0
+on Bybit that day                                       58   1664.0
+                   fills  dollars
+day        coin                  
+2026-01-01 PROMPT      1    -22.7
+2026-12-01 RESOLV      3     33.9

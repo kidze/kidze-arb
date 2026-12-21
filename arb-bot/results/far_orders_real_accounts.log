@@ -1,0 +1,43 @@
+10 big market orders, 60 accounts hit at least 0.7% away
+0x257736 other style: 78 coins, half of the orders within 0.10%
+{'account': '0x71d0e1', 'coins': 53, 'away': '1.1%', 'money': 4014090, 'month': -180881, 'all_time': 3280722, 'since': '2026-01-14', 'days': np.float64(6.8), 'net': -50301, 'per_day': -7353, 'days_up': '50%', 'worst_day': -85429, 'without_best_day': -86601, 'without_best_coin': -81998, 'trips_a_day': 2, 'won': '41%', 'secs': np.float64(17057.4), 'yr': '-67%'}
+0xf36c56 other style: 47 coins, half of the orders within 0.57%
+0xecb63c other style: 84 coins, half of the orders within 0.41%
+0x2a72b5 other style: 35 coins, half of the orders within 0.45%
+{'account': '0xd3342d', 'coins': 35, 'away': '0.9%', 'money': 484314, 'month': 7636, 'all_time': 70319, 'since': '2026-06-17', 'days': np.float64(26.3), 'net': 2301, 'per_day': 87, 'days_up': '56%', 'worst_day': -5876, 'without_best_day': -2931, 'without_best_coin': -1772, 'trips_a_day': 40, 'won': '71%', 'secs': np.float64(18.3), 'yr': '7%'}
+0xa38f19 other style: 59 coins, half of the orders within 0.45%
+{'account': '0x47a447', 'coins': 35, 'away': '0.9%', 'money': 86942, 'month': -3773, 'all_time': -245, 'since': '2026-08-26', 'days': np.float64(40.2), 'net': -2705, 'per_day': -67, 'days_up': '56%', 'worst_day': -4780, 'without_best_day': -4789, 'without_best_coin': -6798, 'trips_a_day': 76, 'won': '63%', 'secs': np.float64(6.8), 'yr': '-28%'}
+0x6ba889 other style: 44 coins, half of the orders within 0.49%
+0xd3943e other style: 20 coins, half of the orders within 0.52%
+0x0eecd6 other style: 44 coins, half of the orders within 0.16%
+0x42d7ae other style: 28 coins, half of the orders within 0.62%
+0xaca2d7 other style: 21 coins, half of the orders within 0.34%
+{'account': '0x045779', 'coins': 171, 'away': '1.0%', 'money': 28141, 'month': 1360, 'all_time': 13895, 'since': '2026-06-03', 'days': np.float64(33.6), 'net': 1812, 'per_day': 54, 'days_up': '82%', 'worst_day': -152, 'without_best_day': 1527, 'without_best_coin': 1411, 'trips_a_day': 166, 'won': '61%', 'secs': np.float64(1.4), 'yr': '70%'}
+{'account': '0x8d8a7c', 'coins': 28, 'away': '0.9%', 'money': 183191, 'month': -22731, 'all_time': 217600, 'since': '2025-12-24', 'days': np.float64(3.2), 'net': -5686, 'per_day': -1762, 'days_up': '25%', 'worst_day': -2305, 'without_best_day': -6460, 'without_best_coin': -6862, 'trips_a_day': 10, 'won': '55%', 'secs': np.float64(1311.9), 'yr': '-351%'}
+0xb2b1d1 other style: 55 coins, half of the orders within 0.52%
+{'account': '0x9982b8', 'coins': 40, 'away': '1.3%', 'money': 64921, 'month': 9336, 'all_time': 23240, 'since': '2026-08-19', 'days': np.float64(41.3), 'net': 12634, 'per_day': 306, 'days_up': '76%', 'worst_day': -1635, 'without_best_day': 10054, 'without_best_coin': 10377, 'trips_a_day': 43, 'won': '69%', 'secs': np.float64(8.3), 'yr': '172%'}
+0xcd82f0 other style: 21 coins, half of the orders within 0.21%
+{'account': '0x78e0bc', 'coins': 35, 'away': '1.0%', 'money': 7635, 'month': 516, 'all_time': 1418, 'since': '2026-08-19', 'days': np.float64(60.0), 'net': 1463, 'per_day': 24, 'days_up': '89%', 'worst_day': -29, 'without_best_day': 1292, 'without_best_coin': 1345, 'trips_a_day': 24, 'won': '69%', 'secs': np.float64(2.7), 'yr': '117%'}
+{'account': '0xf76555', 'coins': 35, 'away': '1.3%', 'money': 43225, 'month': 3237, 'all_time': 3652, 'since': '2024-05-01', 'days': np.float64(59.8), 'net': 5813, 'per_day': 97, 'days_up': '74%', 'worst_day': -199, 'without_best_day': 3854, 'without_best_coin': 3946, 'trips_a_day': 22, 'won': '69%', 'secs': np.float64(2.3), 'yr': '82%'}
+0xe477c3 other style: 22 coins, half of the orders within 0.15%
+{'account': '0x4c226d', 'coins': 56, 'away': '0.9%', 'money': 631501, 'month': 77093, 'all_time': -130268, 'since': '2025-03-12', 'days': np.float64(0.4), 'net': -5395, 'per_day': -13016, 'days_up': '0%', 'worst_day': -5395, 'without_best_day': 0, 'without_best_coin': -5644, 'trips_a_day': 2, 'won': '0%', 'secs': np.float64(nan), 'yr': '-752%'}
+0x7717a7 other style: 169 coins, half of the orders within 0.22%
+{'account': '0x47a67e', 'coins': 52, 'away': '5.1%', 'money': 23281, 'month': 1246, 'all_time': -1494, 'since': '2025-11-05', 'days': np.float64(46.7), 'net': 759, 'per_day': 16, 'days_up': '60%', 'worst_day': -448, 'without_best_day': 227, 'without_best_coin': 101, 'trips_a_day': 21, 'won': '64%', 'secs': np.float64(664.5), 'yr': '25%'}
+{'account': '0xc6de72', 'coins': 48, 'away': '2.0%', 'money': 7086, 'month': -25, 'all_time': -119123, 'since': '2025-01-29', 'days': np.float64(16.8), 'net': -59, 'per_day': -4, 'days_up': '28%', 'worst_day': -56, 'without_best_day': -105, 'without_best_coin': -79, 'trips_a_day': 39, 'won': '53%', 'secs': np.float64(34139.6), 'yr': '-18%'}
+0xc57c39 other style: 52 coins, half of the orders within 0.21%
+{'account': '0x669c8c', 'coins': 66, 'away': '4.0%', 'money': 84480, 'month': 208, 'all_time': 2593, 'since': '2026-10-07', 'days': np.float64(59.9), 'net': 1981, 'per_day': 33, 'days_up': '59%', 'worst_day': -1092, 'without_best_day': 1154, 'without_best_coin': 1496, 'trips_a_day': 40, 'won': '58%', 'secs': np.float64(10.9), 'yr': '14%'}
+0x1cb42f other style: 25 coins, half of the orders within 3.50%
+ account  coins away   money   month  all_time      since  days    net  per_day days_up  worst_day  without_best_day  without_best_coin  trips_a_day won    secs    yr
+0x71d0e1     53 1.1% 4014090 -180881   3280722 2026-01-14   6.8 -50301    -7353     50%     -85429            -86601             -81998            2 41% 17057.4  -67%
+0xd3342d     35 0.9%  484314    7636     70319 2026-06-17  26.3   2301       87     56%      -5876             -2931              -1772           40 71%    18.3    7%
+0x47a447     35 0.9%   86942   -3773      -245 2026-08-26  40.2  -2705      -67     56%      -4780             -4789              -6798           76 63%     6.8  -28%
+0x045779    171 1.0%   28141    1360     13895 2026-06-03  33.6   1812       54     82%       -152              1527               1411          166 61%     1.4   70%
+0x8d8a7c     28 0.9%  183191  -22731    217600 2025-12-24   3.2  -5686    -1762     25%      -2305             -6460              -6862           10 55%  1311.9 -351%
+0x9982b8     40 1.3%   64921    9336     23240 2026-08-19  41.3  12634      306     76%      -1635             10054              10377           43 69%     8.3  172%
+0x78e0bc     35 1.0%    7635     516      1418 2026-08-19  60.0   1463       24     89%        -29              1292               1345           24 69%     2.7  117%
+0xf76555     35 1.3%   43225    3237      3652 2024-05-01  59.8   5813       97     74%       -199              3854               3946           22 69%     2.3   82%
+0x4c226d     56 0.9%  631501   77093   -130268 2025-03-12   0.4  -5395   -13016      0%      -5395                 0              -5644            2  0%     NaN -752%
+0x47a67e     52 5.1%   23281    1246     -1494 2025-11-05  46.7    759       16     60%       -448               227                101           21 64%   664.5   25%
+0xc6de72     48 2.0%    7086     -25   -119123 2025-01-29  16.8    -59       -4     28%        -56              -105                -79           39 53% 34139.6  -18%
+0x669c8c     66 4.0%   84480     208      2593 2026-10-07  59.9   1981       33     59%      -1092              1154               1496           40 58%    10.9   14%
+accounts exit 0

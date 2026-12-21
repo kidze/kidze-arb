@@ -1,0 +1,21 @@
+frozen: {'venues': [0, 4], 'look': 18, 'enter': 0.2, 'exit': 0.0, 'hold': 3.0, 'k': 4, 'lev': 2.0, 'trim': 1.25, 'im': 0.25}
+2025 (used for choosing)              26.8%/yr  worst drop   -2.9%  trades   83  win  66%  funding   32.0  gap    3.1  fees   -4.6  slippage   -3.2  liquidations 0  one-side size 0.63x
+TEST WINDOW                            2.3%/yr  worst drop   -6.0%  trades   80  win  46%  funding   19.6  gap  -10.5  fees   -4.3  slippage   -2.0  liquidations 0  one-side size 0.43x
+test, slippage doubled                 0.4%/yr  worst drop   -6.3%  trades   80  win  41%  funding   19.4  gap  -10.4  fees   -4.3  slippage   -3.9  liquidations 0  one-side size 0.43x
+test, every order 4h late              2.8%/yr  worst drop   -4.4%  trades   80  win  39%  funding   16.8  gap   -7.3  fees   -4.3  slippage   -2.0  liquidations 0  one-side size 0.43x
+for information: patient orders        4.4%/yr  worst drop   -4.7%  trades  106  win  52%  funding   18.8  gap   -9.4  fees   -2.9  slippage   -1.7  liquidations 0  one-side size 0.60x
+test without ARC, MU, NEAR            -3.2%/yr  worst drop   -6.5%  trades   80  win  44%  funding   14.5  gap  -11.2  fees   -4.2  slippage   -1.9  liquidations 0  one-side size 0.40x
+neighbours, %/yr (liquidations): {'look=12': '2.8 (0)', 'enter=0.4': '3.8 (0)', 'hold=5.0': '-0.2 (0)', 'k=6': '2.9 (0)', 'lev=1.5': '0.2 (0)', 'trim=1.5': '3.2 (0)', 'im=0.4': '1.7 (0)'}
+by month %: [1.2, 3.1, -0.1, -5.1, 1.9, 0.0, 1.1, -0.1, 0.9, -0.3, -0.5, 0.0]
+best coins $ {'ARC': 294.0, 'MU': 99.0, 'NEAR': 88.0, 'VVV': 56.0, 'XMR': 53.0} worst $ {'SPCX': -11.0, 'LIT': -25.0, 'SOXL': -55.0, 'CRCL': -102.0, 'WTI': -350.0}
+        n    pnl  funding    gap
+pair                            
+BN>LT  44  374.0   1091.0 -404.0
+LT>BN  36 -122.0    699.0 -559.0
+
+PASS MARK
+   MISS 1. 20% a year
+   MISS 2. 10% with slippage doubled and with 4h delay
+   PASS 3. no liquidation in 2025 or the test window
+   MISS 4. positive without its best 3 coins
+   MISS 5. all neighbours positive

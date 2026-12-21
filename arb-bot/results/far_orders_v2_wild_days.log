@@ -1,0 +1,49 @@
+every day since January 2025 (727 days): BTC high over low, median 3.1%, the wildest fifth from 4.9% | eight big alts: median 5.5%, the wildest fifth from 8.4%
+10 October 2025: BTC 21.2%, alts 197.7% (high over low; the same as a fall of 66% from the high)
+
+THE 24 TEST DAYS: engine against the recorded order book, dollars before requests and server on $10,000, wildest day first
+day          BTC range  BTC that day  alts range  wilder than   fills (planned)   planned     1 s    slow   worst trade (slow)
+2025-12-01       7.9%        -4.5%       10.5%          90%                17       929     929     801          6
+2025-02-01       2.5%        -1.8%        9.9%          88%                14       815     852     783         13
+2026-02-01       4.9%        -2.2%        8.5%          80%                 3        -1       1     -79        -56
+2025-08-01       2.9%        -2.1%        8.3%          79%                 6       224     243     244        -31
+2026-03-01       4.9%        -1.8%        8.0%          78%                 1        16      16      16         16
+2025-01-01       2.5%        +1.1%        7.7%          76%                14       630     630     683          4
+2025-09-01       2.5%        +0.9%        7.4%          74%                 6       322     322     307         24
+2025-10-01       4.2%        +4.0%        7.1%          70%                 9       392     392     372         17
+2025-03-01       3.3%        +2.0%        6.5%          63%                 4       149     149     154         35
+2026-07-01       6.2%        +2.4%        6.3%          61%                 5       122     -13    -115        -39
+2025-04-01       3.9%        +3.2%        6.3%          61%                 7        -5    -647    -265       -168
+2025-07-01       2.2%        -1.4%        6.0%          56%                 1        44      44      44         44
+2026-04-01       2.6%        -0.2%        5.1%          44%                 4       253     253     221         29
+2025-05-01       3.5%        +2.5%        5.0%          41%                 8       367     396     331        -16
+2026-01-01       1.6%        +1.4%        5.0%          41%                 6       209     164     103        -67
+2026-06-01       4.8%        -3.1%        4.7%          36%                 5       105      55      61        -62
+2025-06-01       2.1%        +1.0%        4.3%          29%                 0         0       0       0          0
+2026-09-01       3.7%        -1.5%        4.3%          29%                10       379     347     301        -32
+2026-12-01       3.8%        +0.1%        4.1%          27%                 9       131     121      22        -92
+2026-08-01       1.4%        -0.1%        4.1%          24%                 1        -8      -8     -10        -10
+2026-10-01       2.6%        +1.5%        3.0%          10%                 8       260     260     245          8
+2026-11-01       1.2%        +1.0%        2.4%           4%                 9       195     178    -173       -100
+2026-05-01       3.4%        +2.5%        2.3%           4%                 1        36      36      36         36
+2025-11-01       1.1%        +0.5%        2.3%           3%                 8       254     155     153        -55
+wildest third  8 days, alts range 8.4% | a day: planned $ 416, 1 s $ 423, slow $ 391 | fills a day 8.8 | days down when slow: 1 of 8, worst $-79
+middle third   8 days, alts range 5.6% | a day: planned $ 155, 1 s $  50, slow $  67 | fills a day 5.0 | days down when slow: 2 of 8, worst $-265
+calmest third  8 days, alts range 3.3% | a day: planned $ 156, 1 s $ 136, slow $  72 | fills a day 5.8 | days down when slow: 2 of 8, worst $-173
+share of the whole result made on the wildest third: planned 57%, 1 s 69%, slow 74% | rank correlation of the alts' range with the day's result: planned 0.26, slow 0.37; of BTC's range: -0.03, 0.01
+
+THE LAST 53 DAYS (2026-10-29 to 2026-12-20): candle count, certain fills only (34 fills, $2,256). It sees only spikes on Hyperliquid alone, so it cannot show a losing fill (0 of 34) and has no brake.
+the ten wildest days:
+  2026-12-04  BTC range 28.6% (-13.9% that day)  alts range 32.0%  fills 5  $ 317
+  2026-11-14  BTC range  8.1% (-6.1% that day)  alts range 16.2%  fills 2  $ 118
+  2026-12-03  BTC range 17.3% (-10.3% that day)  alts range 11.6%  fills 4  $ 279
+  2026-12-05  BTC range 12.6% (-5.3% that day)  alts range 11.0%  fills 5  $ 332
+  2026-11-23  BTC range  7.0% (+0.0% that day)  alts range 10.7%  fills 1  $  60
+  2026-11-20  BTC range  8.5% (-4.9% that day)  alts range 10.6%  fills 0  $   0
+  2026-11-05  BTC range  7.7% (-5.5% that day)  alts range 10.6%  fills 0  $   0
+  2026-11-04  BTC range  7.3% (+3.9% that day)  alts range 10.3%  fills 0  $   0
+  2026-10-29  BTC range  5.3% (-4.1% that day)  alts range 10.0%  fills 0  $   0
+  2026-11-21  BTC range 10.6% (+2.2% that day)  alts range  9.7%  fills 1  $  58
+wildest third  17 days, alts range 11.1%: 24 fills, $ 1610 = $94.7 a day, 71% of all
+middle third   17 days, alts range 5.6%: 5 fills, $  331 = $19.5 a day, 15% of all
+calmest third  19 days, alts range 3.7%: 5 fills, $  315 = $16.6 a day, 14% of all

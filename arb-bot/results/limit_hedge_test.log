@@ -1,0 +1,10 @@
+frozen {'dir': 'LT paid > HL', 'edge': 0.0024, 'tol': 0.0005, 'warn': 0.0} | 1.75 hours
+as published                 closed at market $   2.39 = $  32.77 a day | at middle prices $   9.23 | 20-minute parts $ [7.15, -0.26, 1.53, 0.9, 0.58] | fills 57 | traded $12,645 | order moves 11425, extra cost $0.00 | open at the end $7,185
+   best coins {'XRP': 0.23, 'PEPE': 0.29, 'NBIS': 1.15, 'ZEC': 5.62} worst {'XPL': -1.9, 'ADA': -1.17, 'NEAR': -1.1, 'AAVE': -0.86}
+every delay 0.1 s longer     closed at market $  -3.84 = $ -52.71 a day | at middle prices $   3.32 | 20-minute parts $ [3.58, -0.47, 1.61, -1.32, 0.61] | fills 65 | traded $12,564 | order moves 11425, extra cost $0.00 | open at the end $7,547
+info: hedge 0.18 s later     closed at market $  -3.52 = $ -48.26 a day | at middle prices $   3.33 | 20-minute parts $ [2.5, -0.26, 1.37, -0.2, 0.58] | fills 57 | traded $12,645 | order moves 11425, extra cost $0.00 | open at the end $7,185
+info: real delay, 0.74 s     closed at market $ -28.24 = $-387.39 a day | at middle prices $ -21.40 | 20-minute parts $ [-20.19, -0.43, 1.19, -1.87, 0.58] | fills 57 | traded $12,645 | order moves 11425, extra cost $0.00 | open at the end $7,185
+info: 0.38 s for 0.08% more  closed at market $ -21.61 = $-296.40 a day | at middle prices $  -8.03 | 20-minute parts $ [-10.43, -0.46, 0.8, 1.51, 0.23] | fills 45 | traded $9,973 | order moves 11419, extra cost $0.72 | open at the end $7,307
+   PASS more than $5.50 a day
+   PASS positive in more than half of the parts
+   MISS still positive with delays 0.1 s longer

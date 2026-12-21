@@ -1,0 +1,30 @@
+2026: 12 days, 464 coin days with jumps, $10,000, $2,000 an order
+rules                                                X 3% M 0.5% | fills  77, won 84%, mean +1.26%, worst -3.7%, stuck 2 | $   1599 before order moves $   55 and server $12 | net $   1532 in 12 days =  466.0%/yr | days up 10 | without best coin $1236, without best day $1103
+{'2026-01-01': 112.0, '2026-02-01': 429.2, '2026-03-01': 21.5, '2026-04-01': 87.0, '2026-05-01': -7.5, '2026-06-01': 15.3, '2026-07-01': 78.3, '2026-08-01': -5.7, '2026-09-01': 195.8, '2026-10-01': 136.9, '2026-11-01': 338.1, '2026-12-01': 131.2}
+       day   coin  side       usd    deep  hedge_move      secs     pnl
+2026-06-01    DYM     1  844.0962  0.0210     -0.0069     4.796 -0.0369
+2026-12-01 RESOLV    -1  326.2787  0.0285     -0.0221     2.672 -0.0198
+2026-12-01    ACE    -1    9.6011  0.0995      0.0010 54537.424 -0.0198
+2026-09-01     0G    -1  118.1968 -0.0139      0.0022     3.332 -0.0192
+2026-01-01   STBL    -1   74.7533 -0.0164     -0.0028     2.360 -0.0182
+2026-11-01    XPL     1 2000.0000  0.0133     -0.0017     2.261 -0.0128
+2026-11-01    XPL     1   18.8265  0.0014      0.0051     2.193 -0.0104
+2026-09-01    SKR     1 2000.0000  0.0169     -0.0054     7.367 -0.0100
+2026-02-01   MEGA    -1 1741.1768  0.0381     -0.0015    22.682  0.0260
+2026-02-01     ZK    -1 2000.0000  0.0385      0.0072    85.465  0.0273
+2026-07-01   DYDX    -1 2000.0000  0.0522      0.0034    16.321  0.0285
+2026-12-01 RESOLV     1 2000.0000  0.0272     -0.0061    33.534  0.0346
+2026-02-01   ZORA     1   71.3587  0.0441      0.0115  2805.629  0.0426
+2026-11-01    XPL     1 2000.0000  0.0767      0.0269     2.762  0.0743
+hedge after 3 s, slippage doubled                    X 3% M 0.5% | fills  75, won 75%, mean +0.64%, worst -6.1%, stuck 2 | $    987 before order moves $   55 and server $12 | net $    920 in 12 days =  279.7%/yr | days up 10 | without best coin $696, without best day $589
+everything slow: orders move after 2 s, hedge after  X 3% M 0.5% | fills 100, won 57%, mean +0.12%, worst -6.8%, stuck 2 | $     49 before order moves $   25 and server $12 | net $     12 in 12 days =    3.8%/yr | days up 4 | without best coin $-202, without best day $-199
+info: hedge after 10 s                               X 3% M 0.5% | fills  72, won 79%, mean +1.04%, worst -8.2%, stuck 2 | $   1349 before order moves $   57 and server $12 | net $   1280 in 12 days =  389.2%/yr | days up 9 | without best coin $968, without best day $757
+info: hedge after 0.3 s                              X 3% M 0.5% | fills  77, won 84%, mean +1.23%, worst -2.6%, stuck 2 | $   1527 before order moves $   55 and server $12 | net $   1460 in 12 days =  444.1%/yr | days up 10 | without best coin $1187, without best day $1078
+SAFETY rule                                          X 3% M 0.5% | fills  47, won 85%, mean +1.31%, worst -3.7%, stuck 1 | $   1164 before order moves $   83 and server $12 | net $   1069 in 12 days =  325.1%/yr | days up 9 | without best coin $789, without best day $731
+SAFETY, orders 0.7 s, slippage 0.15%                 X 3% M 0.5% | fills  51, won 82%, mean +0.98%, worst -3.7%, stuck 1 | $    906 before order moves $   72 and server $12 | net $    822 in 12 days =  250.0%/yr | days up 8 | without best coin $575, without best day $521
+SAFETY, orders 1 s, slippage 0.15%                   X 3% M 0.5% | fills  63, won 63%, mean +0.48%, worst -3.7%, stuck 1 | $    519 before order moves $   56 and server $12 | net $    451 in 12 days =  137.1%/yr | days up 7 | without best coin $372, without best day $295
+SAFETY, everything slow                              X 3% M 0.5% | fills  71, won 52%, mean -0.21%, worst -6.8%, stuck 1 | $   -201 before order moves $   47 and server $12 | net $   -260 in 12 days =  -79.0%/yr | days up 3 | without best coin $-329, without best day $-370
+NO HEDGE, safety rule                                X 3% M 0.5% | fills  47, won 81%, mean +1.58%, worst -2.9%, stuck 1 | $   1242 before order moves $   83 and server $12 | net $   1146 in 12 days =  348.6%/yr | days up 9 | without best coin $933, without best day $865
+NO HEDGE, orders 0.7 s, slippage 0.15%               X 3% M 0.5% | fills  51, won 71%, mean +1.29%, worst -3.0%, stuck 1 | $   1083 before order moves $   72 and server $12 | net $   1000 in 12 days =  304.0%/yr | days up 9 | without best coin $800, without best day $734
+NO HEDGE, orders 1 s, slippage 0.15%                 X 3% M 0.5% | fills  63, won 59%, mean +0.81%, worst -4.5%, stuck 1 | $    828 before order moves $   56 and server $12 | net $    759 in 12 days =  230.9%/yr | days up 9 | without best coin $664, without best day $562
+NO HEDGE, everything slow                            X 3% M 0.5% | fills  71, won 59%, mean +0.49%, worst -5.2%, stuck 1 | $    408 before order moves $   47 and server $12 | net $    350 in 12 days =  106.4%/yr | days up 8 | without best coin $260, without best day $152

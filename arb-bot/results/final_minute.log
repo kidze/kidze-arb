@@ -1,0 +1,13 @@
+frozen {'th': 0.02, 'side': 'longs receive', 'm': 2, 'n': 2, 'hedged': True}
+2026 SEALED {'cagr': -20.11, 'dd': -19.53, 'events': 210.0, 'win': 32.86, 'median': -0.36, 'worst': -5.76}
+costs doubled again {'cagr': -30.44, 'dd': -29.62, 'events': 210.0, 'win': 21.9, 'median': -0.59, 'worst': -5.97}
+without its best 3 coins ['POWERUSDT', 'ESPORTSUSDT', 'LSKUSDT'] -20.5
+by month $ {'01': -175, '02': 28, '03': -284, '04': -321, '06': -752, '07': -165, '09': -31, '10': -29, '11': -36, '12': -189}
+best $ {'POWERUSDT': 34.0, 'ESPORTSUSDT': 21.0, 'LSKUSDT': -2.0, 'INUSDT': -5.0, 'BANKUSDT': -10.0} worst $ {'EVAAUSDT': -112.0, 'RIVERUSDT': -142.0, 'LABUSDT': -161.0, 'RAVEUSDT': -192.0, 'HUSDT': -610.0}
+neighbours %/yr {'th=0.015': np.float64(-26.4), 'm=1': np.float64(-21.6), 'm=5': np.float64(-21.4), 'n=1': np.float64(-21.4), 'n=5': np.float64(-17.5)}
+PASS MARK
+   MISS 20% a year
+   PASS worst drop under 20%
+   MISS positive without best 3 coins
+   MISS positive with costs doubled again
+   MISS median event positive

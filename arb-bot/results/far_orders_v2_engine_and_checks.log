@@ -1,0 +1,77 @@
+### the bot's engine against the simulator, 12 unseen days of 2026 (tests/test_bot.py)
+12 days, 43 coin days: simulator 62 fills, engine 64, the same 52 | orders placed or moved by the engine 23,856, refused 650
+  order at 3%: simulator 56, engine 55, the same 47
+  order at 5%: simulator 6, engine 9, the same 5
+order price differs by at most 2.4048% (middle 0.1536%), dollars by at most 1960 | result per fill: simulator +1.52%, engine +1.45%, middle difference +0.11%
+dollars: simulator 1,675, engine 1,838
+PASS
+
+### the same on 2025
+11 days, 51 coin days: simulator 94 fills, engine 95, the same 82 | orders placed or moved by the engine 41,353, refused 2,433
+  order at 3%: simulator 77, engine 75, the same 66
+  order at 5%: simulator 17, engine 20, the same 16
+order price differs by at most 1.3220% (middle 0.2245%), dollars by at most 1538 | result per fill: simulator +2.10%, engine +2.34%, middle difference +0.20%
+dollars: simulator 3,774, engine 4,280
+PASS
+
+### reproduction of the first test (research/wide2.py check)
+2025 | as planned (orders follow after 0.5 s) | 421 coin days with jumps
+  v1 band, no refusal of crossing orders, 7 po fills  70 won  96% mean +2.02% worst -17.4% late exits 0 no cash for 0, brake stopped 0 | $  2559 - moves $  75 (32,158 a day) - server $12 = $  2472 | days up  9 worst day $  -63 | without best coin $ 2093, best day $ 1995 | moves counted on the jump days alone: 242,576
+  new band, no refusal                         fills  71 won  96% mean +2.03% worst -17.4% late exits 0 no cash for 0, brake stopped 0 | $  2660 - moves $  73 (32,158 a day) - server $12 = $  2575 | days up  9 worst day $  -67 | without best coin $ 2185, best day $ 1992 | moves counted on the jump days alone: 242,895
+  new band, with refusal                       fills  68 won  94% mean +1.84% worst -17.4% late exits 0 no cash for 0, brake stopped 0 | $  2365 - moves $  77 (32,158 a day) - server $12 = $  2275 | days up  9 worst day $ -239 | without best coin $ 1885, best day $ 1695 | moves counted on the jump days alone: 242,685
+  new band, with refusal, cash at 1x           fills  68 won  94% mean +1.84% worst -17.4% late exits 0 no cash for 0, brake stopped 0 | $  2365 - moves $  77 (32,158 a day) - server $12 = $  2275 | days up  9 worst day $ -239 | without best coin $ 1885, best day $ 1695 | moves counted on the jump days alone: 242,685
+  the same with the emergency brake            fills  66 won  95% mean +1.92% worst -17.4% late exits 0 no cash for 0, brake stopped 2 | $  2394 - moves $  81 (32,158 a day) - server $12 = $  2300 | days up  9 worst day $ -214 | without best coin $ 1910, best day $ 1720 | moves counted on the jump days alone: 242,685
+2025 | 1 s, slippage 0.15% | 421 coin days with jumps
+  v1 band, no refusal of crossing orders, 7 po fills  71 won  92% mean +1.94% worst -14.3% late exits 0 no cash for 0, brake stopped 0 | $  2474 - moves $  73 (32,158 a day) - server $12 = $  2388 | days up 11 worst day $  -13 | without best coin $ 2018, best day $ 1922 | moves counted on the jump days alone: 242,576
+  new band, no refusal                         fills  72 won  92% mean +1.95% worst -14.3% late exits 0 no cash for 0, brake stopped 0 | $  2577 - moves $  70 (32,158 a day) - server $12 = $  2495 | days up 11 worst day $  -13 | without best coin $ 2125, best day $ 1947 | moves counted on the jump days alone: 242,895
+  new band, with refusal                       fills  71 won  89% mean +1.57% worst -14.3% late exits 0 no cash for 0, brake stopped 0 | $  2091 - moves $  71 (32,158 a day) - server $12 = $  2009 | days up 10 worst day $ -212 | without best coin $ 1638, best day $ 1460 | moves counted on the jump days alone: 242,720
+  new band, with refusal, cash at 1x           fills  71 won  89% mean +1.57% worst -14.3% late exits 0 no cash for 0, brake stopped 0 | $  2091 - moves $  71 (32,158 a day) - server $12 = $  2009 | days up 10 worst day $ -212 | without best coin $ 1638, best day $ 1460 | moves counted on the jump days alone: 242,720
+  the same with the emergency brake            fills  70 won  89% mean +1.54% worst -14.3% late exits 0 no cash for 0, brake stopped 1 | $  2089 - moves $  71 (32,158 a day) - server $12 = $  2006 | days up 10 worst day $ -214 | without best coin $ 1635, best day $ 1457 | moves counted on the jump days alone: 242,720
+2025 | everything slow (2 s, slippage 0.2%) | 421 coin days with jumps
+  v1 band, no refusal of crossing orders, 7 po fills  76 won  88% mean +1.54% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2245 - moves $  62 (32,158 a day) - server $12 = $  2171 | days up 11 worst day $  -13 | without best coin $ 1826, best day $ 1704 | moves counted on the jump days alone: 242,576
+  new band, no refusal                         fills  77 won  88% mean +1.56% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2336 - moves $  64 (32,158 a day) - server $12 = $  2260 | days up 11 worst day $  -13 | without best coin $ 1915, best day $ 1678 | moves counted on the jump days alone: 242,895
+  new band, with refusal                       fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744
+  new band, with refusal, cash at 1x           fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744
+  the same with the emergency brake            fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744
+
+### After the independent review (2026-12-21 05:38): all tests again
+tests/test_engine.py: 62 pass, 0 FAIL | failed: 0
+tests/test_shell.py: 12 pass, 0 FAIL | failed: 0
+tests/test_wide2.py: 25 pass, 0 FAIL | failed: 0
+tests/test_wide.py: 24 pass, 0 FAIL | failed: 0
+tests/test_sim.py: 17 pass, 0 FAIL | pass test_no_look_ahead
+tests/test_xemm2.py: 24 pass, 0 FAIL | 24 of 24 pass
+
+tests/test_bot.py, engine against simulator, the way out through the recorded order book (2025, then 2026):
+11 days, 51 coin days, speed planned: simulator 94 fills, engine 94, the same 82 | the engine placed or moved orders 41,381 times (refused 2,469) and took 273 away
+  order at 3%: simulator 77, engine 74, the same 66
+  order at 5%: simulator 17, engine 20, the same 16
+order price differs by at most 1.3220% (middle 0.2291%), dollars by at most 1538 | result per fill: simulator +2.10%, engine +2.23%, middle difference +0.16%
+dollars: simulator 3,774 | engine, out through the RECORDED order book: 4,122 | no cash for 0 fills, emergency brake 0 times
+the way out: 94 closed | seconds from the hit until out: middle 2.6, three quarters within 3, nine tenths within 20, longest 730 | won 91%, worst $-90, best $135
+by order: 3%: 74 fills $2,784, 5%: 20 fills $1,338 | days up 10 of 11, worst day $-5, without the best day $3,193, without the best coin $3,493
+PASS
+12 days, 43 coin days, speed planned: simulator 62 fills, engine 62, the same 51 | the engine placed or moved orders 23,886 times (refused 644) and took 169 away
+  order at 3%: simulator 56, engine 53, the same 46
+  order at 5%: simulator 6, engine 9, the same 5
+order price differs by at most 2.4048% (middle 0.1532%), dollars by at most 1960 | result per fill: simulator +1.52%, engine +1.36%, middle difference +0.02%
+dollars: simulator 1,675 | engine, out through the RECORDED order book: 1,696 | no cash for 0 fills, emergency brake 0 times
+the way out: 62 closed | seconds from the hit until out: middle 3.0, three quarters within 4, nine tenths within 9, longest 6,443 | won 79%, worst $-83, best $131
+by order: 3%: 53 fills $1,162, 5%: 9 fills $534 | days up 10 of 12, worst day $-8, without the best day $1,317, without the best coin $1,493
+PASS
+
+the same with only the 5 levels a side that the live fast feed shows (2025, 2026):
+dollars: simulator 3,774 | engine, out through the RECORDED order book: 4,124 | no cash for 0 fills, emergency brake 0 times
+PASS
+dollars: simulator 1,675 | engine, out through the RECORDED order book: 1,697 | no cash for 0 fills, emergency brake 0 times
+PASS
+
+research/wide2.py check (the first version's test, reproduced):
+  new band, with refusal, cash at 1x           fills  71 won  89% mean +1.57% worst -14.3% late exits 0 no cash for 0, brake stopped 0 | $  2091 - moves $  71 (32,158 a day) - server $12 = $  2009 | days up 10 worst day $ -212 | without best coin $ 1638, best day $ 1460 | moves counted on the jump days alone: 242,720
+  the same with the emergency brake            fills  70 won  89% mean +1.54% worst -14.3% late exits 0 no cash for 0, brake stopped 1 | $  2089 - moves $  71 (32,158 a day) - server $12 = $  2006 | days up 10 worst day $ -214 | without best coin $ 1635, best day $ 1457 | moves counted on the jump days alone: 242,720
+2025 | everything slow (2 s, slippage 0.2%) | 421 coin days with jumps
+  v1 band, no refusal of crossing orders, 7 po fills  76 won  88% mean +1.54% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2245 - moves $  62 (32,158 a day) - server $12 = $  2171 | days up 11 worst day $  -13 | without best coin $ 1826, best day $ 1704 | moves counted on the jump days alone: 242,576
+  new band, no refusal                         fills  77 won  88% mean +1.56% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2336 - moves $  64 (32,158 a day) - server $12 = $  2260 | days up 11 worst day $  -13 | without best coin $ 1915, best day $ 1678 | moves counted on the jump days alone: 242,895
+  new band, with refusal                       fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744
+  new band, with refusal, cash at 1x           fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744
+  the same with the emergency brake            fills  75 won  87% mean +1.43% worst -8.8% late exits 0 no cash for 0, brake stopped 0 | $  2083 - moves $  67 (32,158 a day) - server $12 = $  2003 | days up  9 worst day $  -89 | without best coin $ 1658, best day $ 1421 | moves counted on the jump days alone: 242,744

@@ -1,0 +1,47 @@
+133 coins, 10 October 2025, $2,000 an order, at most 7 at a time
+
+WITH THE HEDGE ON BYBIT
+as planned: orders follow after 0.5 s, hedge after 1 s: 6354 bad fills, median +0.1%, worst single $-359
+     no brake                         fills 2942, result $   -1095, lowest point $   -5162
+     $200 in an hour                  fills  356, result $    2042, lowest point $    -509
+     $200 in an hour, $500 in a day   fills   64, result $    -494, lowest point $    -509
+     $100 in an hour, $300 in a day   fills   40, result $    -318, lowest point $    -343
+slow: 1 s and 3 s, slippage 0.3%: 6642 bad fills, median -0.6%, worst single $-520
+     no brake                         fills 2588, result $  -31615, lowest point $  -31835
+     $200 in an hour                  fills   58, result $    -741, lowest point $    -760
+     $200 in an hour, $500 in a day   fills   49, result $    -530, lowest point $    -557
+     $100 in an hour, $300 in a day   fills   10, result $    -321, lowest point $    -321
+very slow: 2 s and 5 s, slippage 0.5%: 7245 bad fills, median -1.5%, worst single $-678
+     no brake                         fills 2416, result $  -71999, lowest point $  -72017
+     $200 in an hour                  fills   45, result $   -1896, lowest point $   -1896
+     $200 in an hour, $500 in a day   fills    5, result $    -547, lowest point $    -547
+     $100 in an hour, $300 in a day   fills    7, result $    -318, lowest point $    -318
+exchanges nearly down: 5 s and 10 s, slippage 1%: 8160 bad fills, median -3.4%, worst single $-1024
+     no brake                         fills 2027, result $ -124774, lowest point $ -124774
+     $200 in an hour                  fills   36, result $   -1907, lowest point $   -1907
+     $200 in an hour, $500 in a day   fills    5, result $    -564, lowest point $    -564
+     $100 in an hour, $300 in a day   fills    5, result $    -564, lowest point $    -564
+
+WITHOUT A HEDGE, in and out on Hyperliquid alone
+as planned: orders follow after 0.5 s, hedge after 1 s: 6354 bad fills, median +0.4%, worst single $-482
+     no brake                         fills 2942, result $   17217, lowest point $   -4057
+     $200 in an hour                  fills  393, result $    3928, lowest point $    -500
+     $200 in an hour, $500 in a day   fills  114, result $    -500, lowest point $    -500
+     $100 in an hour, $300 in a day   fills  112, result $    -349, lowest point $    -349
+slow: 1 s and 3 s, slippage 0.3%: 6642 bad fills, median +0.2%, worst single $-554
+     no brake                         fills 2588, result $    6532, lowest point $  -10952
+     $200 in an hour                  fills  389, result $    3725, lowest point $    -722
+     $200 in an hour, $500 in a day   fills   81, result $    -722, lowest point $    -722
+     $100 in an hour, $300 in a day   fills   68, result $    -321, lowest point $    -388
+very slow: 2 s and 5 s, slippage 0.5%: 7245 bad fills, median -0.4%, worst single $-683
+     no brake                         fills 2416, result $  -16250, lowest point $  -21677
+     $200 in an hour                  fills  411, result $    3299, lowest point $    -708
+     $200 in an hour, $500 in a day   fills   15, result $    -589, lowest point $    -589
+     $100 in an hour, $300 in a day   fills   13, result $    -369, lowest point $    -369
+exchanges nearly down: 5 s and 10 s, slippage 1%: 8160 bad fills, median -1.3%, worst single $-1054
+     no brake                         fills 2027, result $  -38661, lowest point $  -39010
+     $200 in an hour                  fills   44, result $   -1234, lowest point $   -1234
+     $200 in an hour, $500 in a day   fills   16, result $    -571, lowest point $    -571
+     $100 in an hour, $300 in a day   fills    5, result $    -378, lowest point $    -378
+ordinary days 2025: no brake $2859 (83 fills) | $200/$500 $2859 (83 fills) | $100/$300 $2859 (83 fills) | most fills within a minute: 2
+ordinary days 2026: no brake $1599 (77 fills) | $200/$500 $1599 (77 fills) | $100/$300 $1599 (77 fills) | most fills within a minute: 7

@@ -1,0 +1,21 @@
+frozen: {'venues': [0, 4], 'look': 12, 'enter': 0.2, 'exit': 0.0, 'hold': 5.0, 'k': 3, 'lev': 1.5, 'trim': 1.25, 'im': 0.25}
+2025 (used for choosing)              28.0%/yr  worst drop   -2.8%  trades  114  win  63%  funding   35.7  gap    4.3  fees   -6.2  slippage   -5.1  liquidations 0  one-side size 0.80x
+TEST WINDOW                            1.4%/yr  worst drop   -5.2%  trades  121  win  45%  funding   22.0  gap   -9.9  fees   -6.6  slippage   -3.7  liquidations 0  one-side size 0.63x
+test, slippage doubled                -2.0%/yr  worst drop   -5.6%  trades  120  win  37%  funding   21.8  gap   -9.7  fees   -6.4  slippage   -7.2  liquidations 0  one-side size 0.63x
+test, every order 4h late              0.5%/yr  worst drop   -4.2%  trades  121  win  39%  funding   19.4  gap   -8.3  fees   -6.5  slippage   -3.6  liquidations 0  one-side size 0.63x
+for information: patient orders        7.2%/yr  worst drop   -4.4%  trades  130  win  57%  funding   23.1  gap   -9.4  fees   -3.6  slippage   -2.3  liquidations 0  one-side size 0.66x
+test without ARC, NEAR, XAU           -3.8%/yr  worst drop   -6.5%  trades  118  win  42%  funding   16.4  gap  -10.0  fees   -6.2  slippage   -3.6  liquidations 0  one-side size 0.61x
+neighbours, %/yr (liquidations): {'look=6': '-0.7 (0)', 'look=18': '-0.6 (0)', 'enter=0.4': '1.5 (0)', 'hold=3.0': '2.6 (0)', 'k=2': '1.9 (0)', 'k=4': '1.4 (0)', 'lev=1.0': '1.5 (0)', 'lev=2.0': '3.8 (0)', 'trim=1.5': '2.4 (0)', 'im=0.4': '2.5 (0)'}
+by month %: [0.9, 3.0, -0.1, -4.1, 2.4, 0.1, 0.3, -0.2, 0.8, -0.7, -1.0, 0.0]
+best coins $ {'ARC': 294.0, 'NEAR': 95.0, 'XAU': 57.0, 'VVV': 51.0, 'XMR': 50.0} worst $ {'PONS': -25.0, 'LIT': -28.0, 'SOXL': -62.0, 'CRCL': -99.0, 'WTI': -233.0}
+        n    pnl  funding    gap
+pair                            
+BN>LT  66  273.0   1176.0 -387.0
+LT>BN  55  -99.0    841.0 -515.0
+
+PASS MARK
+   MISS 1. 20% a year
+   MISS 2. 10% with slippage doubled and with 4h delay
+   PASS 3. no liquidation in 2025 or the test window
+   MISS 4. positive without its best 3 coins
+   MISS 5. all neighbours positive

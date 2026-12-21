@@ -1,0 +1,21 @@
+frozen: {'venues': [0, 1], 'look': 6, 'enter': 0.2, 'exit': 0.0, 'hold': 3.0, 'k': 4, 'lev': 1.0, 'trim': 1.5, 'im': 0.25}
+2025 (used for choosing)               6.6%/yr  worst drop   -0.9%  trades  218  win  59%  funding   10.4  gap    4.2  fees   -5.1  slippage   -2.6  liquidations 0  one-side size 0.61x
+TEST WINDOW                            2.8%/yr  worst drop   -2.4%  trades  242  win  49%  funding   10.9  gap    0.0  fees   -5.6  slippage   -2.3  liquidations 0  one-side size 0.54x
+test, slippage doubled                 0.5%/yr  worst drop   -2.7%  trades  242  win  40%  funding   10.8  gap   -0.0  fees   -5.5  slippage   -4.5  liquidations 0  one-side size 0.54x
+test, every order 4h late              0.3%/yr  worst drop   -2.5%  trades  241  win  40%  funding    8.9  gap   -0.7  fees   -5.5  slippage   -2.2  liquidations 0  one-side size 0.54x
+for information: patient orders        7.0%/yr  worst drop   -2.0%  trades  280  win  64%  funding   11.5  gap    0.6  fees   -3.3  slippage   -1.5  liquidations 0  one-side size 0.65x
+test without XMR, XAG, ZEC             0.9%/yr  worst drop   -2.6%  trades  204  win  47%  funding    8.2  gap   -0.6  fees   -4.7  slippage   -1.9  liquidations 0  one-side size 0.45x
+neighbours, %/yr (liquidations): {'look=12': '2.6 (0)', 'enter=0.4': '2.6 (0)', 'hold=5.0': '2.2 (0)', 'k=6': '2.6 (0)', 'lev=1.5': '3.5 (0)', 'trim=1.25': '2.8 (0)', 'trim=none': '2.9 (0)', 'im=0.4': '3.0 (0)'}
+by month %: [-0.3, 0.5, -0.9, -0.7, 0.9, 0.1, 0.5, 0.5, 0.6, 0.2, 0.8, 0.5]
+best coins $ {'XMR': 133.0, 'XAG': 44.0, 'ZEC': 34.0, 'MU': 32.0, 'NEAR': 29.0} worst $ {'SPCX': -8.0, 'XPT': -9.0, 'SOXL': -9.0, 'WTI': -13.0, 'BRENT': -78.0}
+         n    pnl  funding  gap
+pair                           
+HL>LT  133  178.0    600.0 -5.0
+LT>HL  109  115.0    452.0  7.0
+
+PASS MARK
+   MISS 1. 20% a year
+   MISS 2. 10% with slippage doubled and with 4h delay
+   PASS 3. no liquidation in 2025 or the test window
+   PASS 4. positive without its best 3 coins
+   PASS 5. all neighbours positive

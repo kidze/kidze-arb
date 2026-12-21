@@ -1,0 +1,56 @@
+### The bot's engine on the recorded days, all coins of a day in one engine, the way out through the RECORDED order book (tests/test_bot.py books= all=)
+### written 2026-12-21 05:13; dollars are before order moves and server
+
+== 2025, speed planned, every coin day with data
+11 days, 396 coin days, speed planned: simulator 94 fills, engine 100, the same 82 | the engine placed or moved orders 173,764 times (refused 2,765) and took 568 away
+  order at 3%: simulator 77, engine 80, the same 66
+  order at 5%: simulator 17, engine 20, the same 16
+order price differs by at most 1.3220% (middle 0.2291%), dollars by at most 1538 | result per fill: simulator +2.10%, engine +2.23%, middle difference +0.16%
+dollars: simulator 3,774 | engine, out through the RECORDED order book: 4,398 | coin days without a recorded book: 345, the engine's fills there (out through the last trade prices, too kind): 6, $+276, so with a recorded book $4,122 | no cash for 0 fills, emergency brake 0 times
+the way out: 100 closed | seconds from the hit until out: middle 2.6, three quarters within 3, nine tenths within 21, longest 730 | won 92%, worst $-90, best $135
+by order: 3%: 80 fills $3,061, 5%: 20 fills $1,338 | days up 11 of 11, worst day $86, without the best day $3,364, without the best coin $3,770
+
+== 2025, speed 1s, every coin day with data
+11 days, 396 coin days, speed 1s: simulator 94 fills, engine 100, the same 82 | the engine placed or moved orders 163,834 times (refused 2,400) and took 698 away
+  order at 3%: simulator 77, engine 78, the same 65
+  order at 5%: simulator 17, engine 22, the same 17
+order price differs by at most 0.9436% (middle 0.2291%), dollars by at most 1538 | result per fill: simulator +2.10%, engine +1.83%, middle difference +0.14%
+dollars: simulator 3,774 | engine, out through the RECORDED order book: 3,693 | coin days without a recorded book: 345, the engine's fills there (out through the last trade prices, too kind): 5, $+228, so with a recorded book $3,465 | no cash for 0 fills, emergency brake 2 times
+the way out: 100 closed | seconds from the hit until out: middle 2.6, three quarters within 3, nine tenths within 21, longest 730 | won 90%, worst $-294, best $155
+by order: 3%: 78 fills $2,481, 5%: 22 fills $1,212 | days up 10 of 11, worst day $-605, without the best day $2,658, without the best coin $3,065
+
+== 2025, speed slow, every coin day with data
+11 days, 396 coin days, speed slow: simulator 94 fills, engine 115, the same 82 | the engine placed or moved orders 172,574 times (refused 2,114) and took 559 away
+  order at 3%: simulator 77, engine 93, the same 65
+  order at 5%: simulator 17, engine 22, the same 17
+order price differs by at most 1.1012% (middle 0.2524%), dollars by at most 922 | result per fill: simulator +2.10%, engine +1.69%, middle difference +0.08%
+dollars: simulator 3,774 | engine, out through the RECORDED order book: 3,818 | coin days without a recorded book: 345, the engine's fills there (out through the last trade prices, too kind): 13, $+208, so with a recorded book $3,610 | no cash for 0 fills, emergency brake 1 times
+the way out: 115 closed | seconds from the hit until out: middle 5.2, three quarters within 6, nine tenths within 23, longest 731 | won 86%, worst $-168, best $130
+by order: 3%: 93 fills $2,430, 5%: 22 fills $1,387 | days up 10 of 11, worst day $-176, without the best day $2,933, without the best coin $3,239
+
+== 2026, speed planned, every coin day with data
+12 days, 464 coin days, speed planned: simulator 62 fills, engine 69, the same 51 | the engine placed or moved orders 140,301 times (refused 666) and took 300 away
+  order at 3%: simulator 56, engine 60, the same 46
+  order at 5%: simulator 6, engine 9, the same 5
+order price differs by at most 2.4048% (middle 0.1532%), dollars by at most 1960 | result per fill: simulator +1.52%, engine +1.42%, middle difference +0.02%
+dollars: simulator 1,675 | engine, out through the RECORDED order book: 1,885 | coin days without a recorded book: 421, the engine's fills there (out through the last trade prices, too kind): 7, $+189, so with a recorded book $1,696 | no cash for 0 fills, emergency brake 0 times
+the way out: 69 closed | seconds from the hit until out: middle 2.7, three quarters within 4, nine tenths within 7, longest 6,443 | won 81%, worst $-83, best $131
+by order: 3%: 60 fills $1,351, 5%: 9 fills $534 | days up 10 of 12, worst day $-8, without the best day $1,483, without the best coin $1,682
+
+== 2026, speed 1s, every coin day with data
+12 days, 464 coin days, speed 1s: simulator 62 fills, engine 91, the same 52 | the engine placed or moved orders 139,985 times (refused 509) and took 310 away
+  order at 3%: simulator 56, engine 80, the same 47
+  order at 5%: simulator 6, engine 11, the same 5
+order price differs by at most 1.9374% (middle 0.1594%), dollars by at most 1960 | result per fill: simulator +1.52%, engine +0.93%, middle difference +0.09%
+dollars: simulator 1,675 | engine, out through the RECORDED order book: 1,564 | coin days without a recorded book: 421, the engine's fills there (out through the last trade prices, too kind): 15, $+154, so with a recorded book $1,410 | no cash for 0 fills, emergency brake 0 times
+the way out: 91 closed | seconds from the hit until out: middle 2.7, three quarters within 4, nine tenths within 6, longest 6,443 | won 70%, worst $-70, best $152
+by order: 3%: 80 fills $1,060, 5%: 11 fills $503 | days up 11 of 12, worst day $-8, without the best day $1,186, without the best coin $1,360
+
+== 2026, speed slow, every coin day with data
+12 days, 464 coin days, speed slow: simulator 62 fills, engine 97, the same 44 | the engine placed or moved orders 139,057 times (refused 331) and took 401 away
+  order at 3%: simulator 56, engine 84, the same 40
+  order at 5%: simulator 6, engine 13, the same 4
+order price differs by at most 4.5546% (middle 0.1536%), dollars by at most 1960 | result per fill: simulator +1.52%, engine +0.47%, middle difference -0.11%
+dollars: simulator 1,675 | engine, out through the RECORDED order book: 785 | coin days without a recorded book: 421, the engine's fills there (out through the last trade prices, too kind): 26, $+157, so with a recorded book $628 | no cash for 0 fills, emergency brake 1 times
+the way out: 97 closed | seconds from the hit until out: middle 5.2, three quarters within 7, nine tenths within 9, longest 6,444 | won 66%, worst $-100, best $106
+by order: 3%: 84 fills $380, 5%: 13 fills $405 | days up 8 of 12, worst day $-174, without the best day $454, without the best coin $590
