@@ -403,16 +403,32 @@ whether the ordinary-day figure reaches it.
 
 # Version 3: what 2025 says (02:00 on 2026-12-22; 2026 still unread for version 3)
 
-Twelve recorded days, $10,000, orders of $66 to $82 on 122 to 152 coins (research/wide3.py; the timer counted at 576 requests a day). Net = after requests, planned / 1 s / slow:
+Twelve recorded days, $10,000, orders of $66 to $82 on 122 to 152 coins (research/wide3.py, results/far_orders_v3_2025.log; the log counts the timer at 1,440 requests a day, this table at the rule's 576). Net = after requests, planned / 1 s / slow:
 
 | band (closer / farther) | fills | before requests | net, 12 days | net a day |
 |---|---|---|---|---|
 | 1% / 3% | 63 / 62 / 69 | $98 / $81 / $68 | $74.7 / $57.6 / $44.8 | $6.22 / $4.80 / $3.73 |
-| 1% / 2% | 68 / 69 / 77 | $108 / $90 / $82 | $74.7 / $56.6 / $48.8 | $6.23 / $4.72 / $4.06 |
+| 1% / 2% | 68 / 69 / 77 | $108 / $90 / $82 | $74.7 / $56.6 / $48.7 | $6.23 / $4.72 / $4.06 |
 | 1% / 1% | 79 / 81 / 88 | $123 / $100 / $87 | $58.8 / $35.6 / $23.5 | $4.90 / $2.96 / $1.96 |
 
 By the rule (the worst of the three speeds) the band is 1% / 2%. No order was refused for margin, none was under $10, the brake never fired; 84 to 96% of the fills won, +1.4 to +2.2% of the order each.
-These are busy days. Ordinary days (candles of the last 52 days, certain hits only): 26 hits of the 3% order on 21 coins, about $1.5 a day before requests of about $1 a day at this size.
-So with the orders of one side worth the account, $10,000 earns a few percent a year: far below the 20% bar. Three times the exposure would lift it to roughly 20%, with a crash night costing three times as much.
+These are busy days. Ordinary days (candles of the last 52 days, certain hits only): 26 hits of the 3% order on 21 coins, about $1.5 a day before requests of about $1 a day at this size (too low, see the last section).
+So with the orders of one side worth the account, $10,000 earns a few percent a year: far below the 20% bar. Three times the exposure would lift it to roughly 20%, with a crash night costing three times as much. (Both too kind, see the last section.)
 Where the hits fall: on 2025's busy days more on the most traded coins, on the recent ordinary days evenly over the list, so no coin selection is added.
 Not done yet: the one read of 2026, the crash night, the paper bot (bot.py on branch wip-version-3-bot is unfinished and untested).
+
+# Retired on 22 December 2026, with a correction
+
+**Correction.** The section above put the requests at "about $1 a day" on ordinary days. That was an estimate, and too low. Counted on the same candles (research/wide3_ordinary_days.py,
+results/far_orders_v3_ordinary_days.log) the orders are moved 3,300 to 4,400 times a day, and with the timer the requests cost about $2 a day. First figure: 52 days of 15-minute candles; second: 17 days of
+5-minute candles. Only certain hits are counted, so the true number of hits is somewhat higher; refused orders are not counted, so the requests are somewhat higher too.
+
+| orders of one side, $10,000 | hits, a day | requests, a day | net, a day | a year |
+|---|---|---|---|---|
+| 1 x the account (the rule) | $1.55 / $2.37 | $1.91 / $2.40 | -$0.35 / -$0.03 | -1% / 0% |
+| 2 x (never tested in a crash) | $3.11 / $4.74 | $1.85 / $2.32 | +$1.26 / +$2.42 | +5% / +9% |
+| 3 x (never tested in a crash) | $4.66 / $7.11 | $1.80 / $2.23 | +$2.86 / +$4.88 | +10% / +18% |
+
+So under the exchange's real margin rule the idea earns about nothing on ordinary days, and stays under the 20% bar even at three times the exposure.
+
+**Retired.** No paper run of version 3, no real money, nothing of it runs any more. Left undone: the read of the recorded days of 2026 and the crash night for version 3, and the version-3 bot.
