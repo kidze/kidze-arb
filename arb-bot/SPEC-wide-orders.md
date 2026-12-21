@@ -400,3 +400,19 @@ two months, scaled to the order's size. The same test with the orders of one sid
 
 **What decides.** Positive on 2026 after requests at all three speeds: the paper bot is built on these rules and run. Not positive: no paper run. The owner's bar is 20% a year; the report says plainly
 whether the ordinary-day figure reaches it.
+
+# Version 3: what 2025 says (02:00 on 2026-12-22; 2026 still unread for version 3)
+
+Twelve recorded days, $10,000, orders of $66 to $82 on 122 to 152 coins (research/wide3.py; the timer counted at 576 requests a day). Net = after requests, planned / 1 s / slow:
+
+| band (closer / farther) | fills | before requests | net, 12 days | net a day |
+|---|---|---|---|---|
+| 1% / 3% | 63 / 62 / 69 | $98 / $81 / $68 | $74.7 / $57.6 / $44.8 | $6.22 / $4.80 / $3.73 |
+| 1% / 2% | 68 / 69 / 77 | $108 / $90 / $82 | $74.7 / $56.6 / $48.8 | $6.23 / $4.72 / $4.06 |
+| 1% / 1% | 79 / 81 / 88 | $123 / $100 / $87 | $58.8 / $35.6 / $23.5 | $4.90 / $2.96 / $1.96 |
+
+By the rule (the worst of the three speeds) the band is 1% / 2%. No order was refused for margin, none was under $10, the brake never fired; 84 to 96% of the fills won, +1.4 to +2.2% of the order each.
+These are busy days. Ordinary days (candles of the last 52 days, certain hits only): 26 hits of the 3% order on 21 coins, about $1.5 a day before requests of about $1 a day at this size.
+So with the orders of one side worth the account, $10,000 earns a few percent a year: far below the 20% bar. Three times the exposure would lift it to roughly 20%, with a crash night costing three times as much.
+Where the hits fall: on 2025's busy days more on the most traded coins, on the recent ordinary days evenly over the list, so no coin selection is added.
+Not done yet: the one read of 2026, the crash night, the paper bot (bot.py on branch wip-version-3-bot is unfinished and untested).

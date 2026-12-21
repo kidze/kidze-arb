@@ -43,6 +43,16 @@ class Side:
                 return price
         return None
 
+    def until(self, t):
+        """When the order that was in force at time t ended: moved or taken away (None: not yet, as far as anything on its way says)."""
+        for at, _ in self.live:
+            if at > t:
+                return at
+        for at, _, _ in self.sent:
+            if at > t:
+                return at
+        return None
+
 
 class Coin:
     def __init__(self, name, ref, par=1.0):
@@ -268,6 +278,23 @@ class Engine:
             s.pos = dict(id=self.count, c=c, s=s, d=d, t=t, price=mine, swept=p * q, fair=c.pr * c.ratio, ratio=c.ratio, stage="filling", parts=[])
             self.open.append(s.pos)
             self.on_open(c)
+
+    def hit(self, c, s, t, price, now, ratio=None):
+        """An order that was hit while the bot could not see the trades (found afterwards in the exchange's candles): it counts as filled in full at its own price at time t, and the
+        position waits for the price to be back like any other. Returns the position, or None if the exchange would not have filled it (no margin, under $10, the side already has one)."""
+        usd = self.usd(c, price)
+        if s.pos is not None or usd < MIN_ORDER or (CASH is None and self.margin(s, price) > self.equity()):
+            return None
+        if s.want is not None:
+            self.drop(c, s, now)                                            # an order placed since then is taken away: one order or one position a side
+        self.count += 1
+        s.pos = dict(id=self.count, c=c, s=s, d=s.d, t=t, price=price, swept=usd, fair=price / (1 - s.d * s.x), ratio=ratio or c.ratio or c.par, usd=usd, coins=usd / price, left=usd / price,
+                     parts=[], held=now, stage="holding", blind=True)
+        s.last = (t, usd)
+        self.open.append(s.pos)
+        self.on_open(c)
+        self.on_change()
+        return s.pos
 
     # ---- the rest happens by the clock
     def tick(self, t):
