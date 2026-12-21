@@ -1,0 +1,57 @@
+09:51:21 SNAP 1 start
+09:52:43 events 14063 82
+09:57:46 books 184424 174980 304
+10:00:31 kalshi 167201 164
+10:02:14 kalshi events 17970
+10:02:17 cands total 60197 kept 10396 positive 83 [('B_YES', 0.9758, 2137.0), ('B_YES', 0.408, 2780.0), ('B_YES', 0.6779, 766.5), ('B_YES', 0.4762, 1019.0), ('B_YES', 0.1659, 2778.6), ('B_YES', 0.4898, 367.2)]
+10:02:18 micropolls 0 watch events 40
+10:02:18 sleep 4
+10:02:21 SNAP 2 start
+10:03:27 events 14083 66
+10:08:37 books 184940 175532 310
+10:11:15 kalshi 167551 158
+10:11:30 cands total 60005 kept 10398 positive 82 [('B_YES', 0.951, 2164.2), ('B_YES', 1.0656, 1258.3), ('B_YES', 0.4872, 1011.5), ('B_YES', 0.5656, 856.6), ('B_YES', 0.1748, 2757.6), ('B_YES', 0.2399, 796.2)]
+10:13:00 micropolls 4 watch events 40
+10:13:00 sleep 21
+10:13:21 SNAP 3 start
+10:14:17 events 14078 56
+10:19:25 books 185004 175496 308
+10:22:23 kalshi 167681 178
+10:22:53 cands total 60066 kept 10700 positive 81 [('B_YES', 0.9584, 2156.0), ('B_YES', 1.3713, 819.9), ('B_YES', 0.1792, 2747.4), ('B_YES', 0.4821, 1015.0), ('B_YES', 0.6684, 695.9), ('B_YES', 0.2439, 793.7)]
+10:24:02 micropolls 3 watch events 40
+10:24:02 sleep 20
+10:24:21 SNAP 4 start
+10:25:59 events 14066 98
+10:31:16 books 184906 175364 316
+10:33:58 kalshi 167672 162
+10:34:25 cands total 59876 kept 10596 positive 84 [('B_YES', 0.9684, 2145.1), ('B_YES', 1.3307, 1166.4), ('B_YES', 0.5606, 878.6), ('B_YES', 0.4821, 1015.0), ('B_YES', 0.1117, 2115.5), ('B_YES', 0.4898, 367.2)]
+10:34:48 micropolls 1 watch events 40
+10:34:48 sleep 33
+10:35:21 SNAP 5 start
+10:36:48 events 14052 86
+10:42:04 books 184704 175298 316
+10:44:55 kalshi 167676 171
+10:45:10 cands total 60022 kept 10700 positive 81 [('B_YES', 1.1929, 1958.2), ('B_YES', 0.9634, 2150.5), ('B_YES', 0.3313, 2450.0), ('B_YES', 0.6752, 806.5), ('B_YES', 0.4939, 1006.9), ('B_YES', 0.5383, 449.9)]
+10:45:56 micropolls 2 watch events 40
+10:45:56 sleep 26
+10:46:21 SNAP 6 start
+10:47:26 events 14049 64
+10:51:46 books 184698 175238 260
+10:54:23 kalshi 167695 157
+10:54:42 cands total 60021 kept 10724 positive 81 [('B_YES', 0.9498, 2165.6), ('B_YES', 1.3622, 1095.7), ('B_YES', 0.541, 1123.4), ('B_YES', 0.4893, 1010.1), ('B_YES', 0.1972, 2064.4), ('B_YES', 0.0917, 2665.8)]
+10:56:56 micropolls 6 watch events 40
+10:56:56 sleep 26
+10:57:21 SNAP 7 start
+10:58:31 events 14066 69
+11:02:34 books 185566 176118 244
+11:05:06 kalshi 167748 152
+11:05:34 cands total 60148 kept 10692 positive 80 [('B_YES', 0.9658, 2147.9), ('B_YES', 1.3699, 968.1), ('B_YES', 0.6094, 955.7), ('B_YES', 0.1301, 2186.9), ('B_YES', 0.4898, 367.2), ('B_YES', 0.2551, 471.7)]
+11:07:48 micropolls 6 watch events 40
+11:07:48 sleep 33
+11:08:21 SNAP 8 start
+11:09:33 events 14064 72
+11:13:55 books 185096 175674 262
+11:16:27 kalshi 168111 152
+11:16:54 cands total 60209 kept 10757 positive 80 [('B_YES', 0.9595, 2150.6), ('B_YES', 1.3696, 1017.5), ('B_YES', 0.6148, 958.7), ('B_YES', 0.2122, 2038.9), ('B_YES', 0.538, 398.0), ('B_YES', 0.4898, 367.2)]
+11:18:47 micropolls 5 watch events 40
+11:18:47 DONE total min 87.4

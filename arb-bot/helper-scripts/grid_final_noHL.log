@@ -1,0 +1,64 @@
+LT+AS+BY | settings 972 | profitable 920 | %/yr worst/median/best -56.5 10.7 21.8 | worst drop median/worst -1.8 -63.8 | never liquidated 870 of 972 -> their %/yr median/best 11.2 21.8
+LT+AS+BN | settings 972 | profitable 864 | %/yr worst/median/best -100.0 14.4 28.3 | worst drop median/worst -1.6 -100.0 | never liquidated 790 of 972 -> their %/yr median/best 15.4 28.3
+LT+BY | settings 972 | profitable 965 | %/yr worst/median/best -56.5 12.0 24.0 | worst drop median/worst -1.6 -62.7 | never liquidated 964 of 972 -> their %/yr median/best 12.0 24.0
+LT+BN | settings 972 | profitable 905 | %/yr worst/median/best -91.5 15.0 29.7 | worst drop median/worst -1.5 -93.3 | never liquidated 896 of 972 -> their %/yr median/best 15.7 29.7
+    LT+AS+BY im=0.25 | %/yr median 11.8 | worst drop median -2.2 worst -63.8 | liquidated in 82 of 324 | never liquidated: median 13.4 best 21.8
+    LT+AS+BY im=0.4 | %/yr median 11.1 | worst drop median -1.8 worst -18.4 | liquidated in 15 of 324 | never liquidated: median 11.2 best 19.3
+    LT+AS+BY im=0.5 | %/yr median 9.9 | worst drop median -1.6 worst -19.3 | liquidated in 5 of 324 | never liquidated: median 9.9 best 17.5
+    LT+AS+BN im=0.25 | %/yr median 14.7 | worst drop median -2.2 worst -94.3 | liquidated in 134 of 324 | never liquidated: median 18.2 best 28.3
+    LT+AS+BN im=0.4 | %/yr median 15.7 | worst drop median -1.5 worst -100.0 | liquidated in 36 of 324 | never liquidated: median 16.0 best 24.2
+    LT+AS+BN im=0.5 | %/yr median 13.7 | worst drop median -1.6 worst -100.0 | liquidated in 12 of 324 | never liquidated: median 13.9 best 21.3
+    LT+BY im=0.25 | %/yr median 13.4 | worst drop median -1.7 worst -62.7 | liquidated in 5 of 324 | never liquidated: median 13.4 best 24.0
+    LT+BY im=0.4 | %/yr median 11.8 | worst drop median -1.6 worst -59.6 | liquidated in 1 of 324 | never liquidated: median 11.8 best 20.9
+    LT+BY im=0.5 | %/yr median 11.2 | worst drop median -1.5 worst -18.8 | liquidated in 2 of 324 | never liquidated: median 11.2 best 20.4
+    LT+BN im=0.25 | %/yr median 15.7 | worst drop median -1.6 worst -93.3 | liquidated in 51 of 324 | never liquidated: median 16.8 best 29.7
+    LT+BN im=0.4 | %/yr median 16.1 | worst drop median -1.5 worst -63.7 | liquidated in 15 of 324 | never liquidated: median 16.3 best 25.3
+    LT+BN im=0.5 | %/yr median 14.5 | worst drop median -1.5 worst -46.0 | liquidated in 10 of 324 | never liquidated: median 14.6 best 23.0
+    LT+AS+BY lev=1.0 | %/yr median 8.8 | worst drop median -1.5 worst -13.0 | liquidated in 61 of 324 | never liquidated: median 9.5 best 16.2
+    LT+AS+BY lev=1.5 | %/yr median 11.1 | worst drop median -2.0 worst -23.9 | liquidated in 30 of 324 | never liquidated: median 11.4 best 19.3
+    LT+AS+BY lev=2.0 | %/yr median 12.9 | worst drop median -2.1 worst -63.8 | liquidated in 11 of 324 | never liquidated: median 13.0 best 21.8
+    LT+AS+BN lev=1.0 | %/yr median 12.5 | worst drop median -1.1 worst -32.2 | liquidated in 59 of 324 | never liquidated: median 13.3 best 25.4
+    LT+AS+BN lev=1.5 | %/yr median 14.6 | worst drop median -1.6 worst -70.4 | liquidated in 61 of 324 | never liquidated: median 15.8 best 25.0
+    LT+AS+BN lev=2.0 | %/yr median 16.1 | worst drop median -2.0 worst -100.0 | liquidated in 62 of 324 | never liquidated: median 17.2 best 28.3
+    LT+BY lev=1.0 | %/yr median 10.1 | worst drop median -1.2 worst -3.1 | liquidated in 0 of 324 | never liquidated: median 10.1 best 17.8
+    LT+BY lev=1.5 | %/yr median 12.4 | worst drop median -1.7 worst -15.5 | liquidated in 1 of 324 | never liquidated: median 12.4 best 20.9
+    LT+BY lev=2.0 | %/yr median 13.9 | worst drop median -2.1 worst -62.7 | liquidated in 7 of 324 | never liquidated: median 14.0 best 24.0
+    LT+BN lev=1.0 | %/yr median 12.5 | worst drop median -1.1 worst -1.9 | liquidated in 0 of 324 | never liquidated: median 12.5 best 19.0
+    LT+BN lev=1.5 | %/yr median 16.0 | worst drop median -1.5 worst -63.6 | liquidated in 22 of 324 | never liquidated: median 16.3 best 26.2
+    LT+BN lev=2.0 | %/yr median 17.5 | worst drop median -1.9 worst -93.3 | liquidated in 54 of 324 | never liquidated: median 18.2 best 29.7
+    LT+AS+BY k=4 | %/yr median 12.5 | worst drop median -2.1 worst -63.8 | liquidated in 11 of 324 | never liquidated: median 12.6 best 21.8
+    LT+AS+BY k=6 | %/yr median 10.9 | worst drop median -1.7 worst -16.1 | liquidated in 25 of 324 | never liquidated: median 11.2 best 20.3
+    LT+AS+BY k=8 | %/yr median 9.1 | worst drop median -1.7 worst -23.9 | liquidated in 66 of 324 | never liquidated: median 9.7 best 16.1
+    LT+AS+BN k=4 | %/yr median 15.9 | worst drop median -2.1 worst -100.0 | liquidated in 68 of 324 | never liquidated: median 16.7 best 28.3
+    LT+AS+BN k=6 | %/yr median 15.0 | worst drop median -1.6 worst -60.3 | liquidated in 39 of 324 | never liquidated: median 15.4 best 25.4
+    LT+AS+BN k=8 | %/yr median 12.8 | worst drop median -1.3 worst -52.9 | liquidated in 75 of 324 | never liquidated: median 14.0 best 22.6
+    LT+BY k=4 | %/yr median 13.8 | worst drop median -2.1 worst -62.7 | liquidated in 8 of 324 | never liquidated: median 13.8 best 24.0
+    LT+BY k=6 | %/yr median 11.7 | worst drop median -1.5 worst -4.7 | liquidated in 0 of 324 | never liquidated: median 11.7 best 20.8
+    LT+BY k=8 | %/yr median 10.6 | worst drop median -1.4 worst -3.5 | liquidated in 0 of 324 | never liquidated: median 10.6 best 16.9
+    LT+BN k=4 | %/yr median 16.9 | worst drop median -2.1 worst -93.3 | liquidated in 54 of 324 | never liquidated: median 17.8 best 29.7
+    LT+BN k=6 | %/yr median 15.0 | worst drop median -1.5 worst -59.9 | liquidated in 20 of 324 | never liquidated: median 15.7 best 26.6
+    LT+BN k=8 | %/yr median 13.7 | worst drop median -1.2 worst -31.2 | liquidated in 2 of 324 | never liquidated: median 13.8 best 22.4
+3888 settings in 464 s
+highest results among the never liquidated (not how the setting is chosen):
+         venues  look  enter  exit  hold  k  lev  trim    im  delta   cagr    dd  calmar  sharpe  trades    win  days   fund   gap  fees  slip  liq  trims  slots  gross
+1398     (0, 4)    12    0.2   0.0   5.0  4  2.0   1.5  0.25    0.6  29.73 -2.77   10.74    3.12     125  58.40  5.59  39.14  4.03 -6.77 -5.97    0     12   1.92   0.90
+1317     (0, 4)    12    0.2   0.0   3.0  4  2.0   1.5  0.25    0.6  29.49 -2.88   10.26    3.13      98  61.22  5.93  35.85  4.11 -5.37 -4.55    0      7   1.59   0.76
+3261  (0, 2, 4)    12    0.2   0.0   3.0  4  2.0   1.5  0.25    0.6  28.30 -2.88    9.84    2.99      93  62.37  6.05  34.79  4.09 -5.08 -4.45    0      6   1.54   0.73
+993      (0, 4)     6    0.2   0.0   3.0  4  2.0   1.5  0.25    0.6  28.22 -2.77   10.20    2.76     146  52.74  4.86  37.59  5.63 -7.91 -6.41    0      8   1.95   0.93
+1560     (0, 4)    12    0.4   0.0   5.0  4  2.0   1.5  0.25    0.6  28.13 -3.02    9.32    2.89      79  65.82  5.52  33.64  3.17 -4.21 -4.04    0      5   1.20   0.56
+1722     (0, 4)    18    0.2   0.0   5.0  4  2.0   1.5  0.25    0.6  28.04 -2.89    9.72    2.97     116  56.03  5.42  36.04  3.78 -6.20 -5.02    0      5   1.72   0.81
+
+CHOSEN BY THE RULE IN SPEC.md, per venue set (safe together with all neighbours): 2618 candidates
+      near_median  near_worst  near_n     venues  look  enter  exit  hold  k  lev  trim    im  delta   cagr    dd  calmar  sharpe  trades    win  days   fund   gap  fees  slip  liq  trims  slots  gross
+1362        24.13       12.89       7     (0, 4)    18    0.2   0.0   3.0  4  2.0  1.25  0.25    0.6  26.82 -2.86    9.39    2.89      83  66.27  5.96  32.06  3.06 -4.56 -3.21    0     15   1.36   0.63
+2462        23.09       12.46       7  (0, 2, 4)    18    0.2   0.0   3.0  4  2.0  1.25  0.25    0.6  25.86 -2.86    9.05    2.85      79  64.56  6.14  29.96  3.94 -4.19 -2.90    0     14   1.33   0.59
+1445        22.22       18.06       8     (0, 4)    18    0.2   0.0   5.0  6  2.0  1.25  0.25    0.6  22.22 -1.92   11.55    3.45     146  56.85  5.49  28.85  3.17 -5.42 -3.96    0     24   2.20   0.70
+1385        22.14       18.43       9     (0, 4)    18    0.2   0.0   3.0  6  2.0  1.50  0.25    0.6  22.12 -1.93   11.44    3.40     110  68.18  5.75  26.52  2.81 -4.12 -2.73    0      7   1.73   0.57
+2515        21.62       18.50       9  (0, 2, 4)    18    0.2   0.0   5.0  6  2.0  1.50  0.25    0.6  22.79 -1.92   11.84    3.50     134  59.70  5.91  29.77  2.68 -5.00 -3.84    0      9   2.17   0.71
+2499        21.28       16.82       9  (0, 2, 4)    18    0.2   0.0   5.0  4  1.5  1.50  0.25    0.6  22.60 -2.20   10.29    3.15     121  57.85  5.63  29.29  3.13 -5.06 -4.00    0      8   1.87   0.68
+323         19.43       16.10       9     (0, 3)    12    0.2   0.0   3.0  4  2.0  1.50  0.25    0.6  20.06 -1.83   10.93    2.77      88  64.77  5.83  31.94 -1.42 -5.09 -4.72    0      5   1.41   0.66
+41          18.64       15.87       9     (0, 3)     6    0.2   0.0   3.0  6  2.0  1.50  0.25    0.6  20.77 -1.40   14.84    3.17     180  56.11  4.78  35.62 -1.32 -7.26 -5.88    0      7   2.36   0.78
+320         18.52       14.79       8     (0, 3)    12    0.2   0.0   3.0  4  2.0  1.25  0.25    0.6  17.29 -1.84    9.41    2.48      89  65.17  5.81  30.53 -2.86 -5.10 -4.65    0     17   1.42   0.65
+1809        17.36        9.89       8  (0, 2, 3)    12    0.2   0.0   3.0  4  2.0  1.25  0.25    0.6  17.36 -1.85    9.40    2.28      85  69.41  6.20  30.38 -2.38 -4.89 -4.58    0     17   1.44   0.65
+1853        17.22        7.21      10  (0, 2, 3)    12    0.2   0.0   5.0  4  1.5  1.50  0.25    0.6  18.16 -2.09    8.71    2.46     132  53.03  5.39  31.22 -0.71 -6.00 -5.58    0      6   1.95   0.72
+1804        17.13       12.28      10  (0, 2, 3)    12    0.2   0.0   3.0  4  1.5  1.50  0.25    0.6  18.06 -1.62   11.14    2.94      91  69.23  6.35  27.88 -1.09 -4.05 -3.72    0      5   1.58   0.57

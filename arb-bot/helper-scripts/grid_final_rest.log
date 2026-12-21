@@ -1,0 +1,28 @@
+LT+AS | settings 972 | profitable 905 | %/yr worst/median/best -64.1 2.8 6.6 | worst drop median/worst -1.2 -65.5 | never liquidated 905 of 972 -> their %/yr median/best 2.9 6.6
+LT+AS+BY+BN | settings 972 | profitable 74 | %/yr worst/median/best -100.0 -44.0 19.8 | worst drop median/worst -48.3 -100.0 | never liquidated 57 of 972 -> their %/yr median/best 8.8 19.8
+LT+BY+BN | settings 972 | profitable 124 | %/yr worst/median/best -100.0 -37.3 24.7 | worst drop median/worst -45.3 -100.0 | never liquidated 82 of 972 -> their %/yr median/best 14.1 24.7
+AS+BY | settings 972 | profitable 228 | %/yr worst/median/best -75.4 -1.1 1.9 | worst drop median/worst -4.1 -76.0 | never liquidated 873 of 972 -> their %/yr median/best -0.8 1.9
+AS+BY+BN | settings 972 | profitable 70 | %/yr worst/median/best -100.0 -45.7 22.4 | worst drop median/worst -49.5 -100.0 | never liquidated 47 of 972 -> their %/yr median/best 10.5 22.4
+AS+BN | settings 972 | profitable 887 | %/yr worst/median/best -100.0 11.6 26.9 | worst drop median/worst -1.0 -100.0 | never liquidated 879 of 972 -> their %/yr median/best 11.9 26.9
+BY+BN | settings 972 | profitable 25 | %/yr worst/median/best -100.0 -41.7 15.8 | worst drop median/worst -48.8 -100.0 | never liquidated 15 of 972 -> their %/yr median/best 8.5 15.8
+6804 settings in 1117 s
+highest results among the never liquidated (not how the setting is chosen):
+      venues  look  enter  exit  hold  k  lev          trim    im  delta   cagr    dd  calmar  sharpe  trades    win   days   fund   gap  fees  slip  liq  trims  slots  gross
+2643  (2, 4)    18    0.2   0.0   3.0  6  2.0  9.000000e+09  0.25    0.6  26.92 -1.11   24.17    4.60      28  82.14   8.93  28.26  2.48 -1.86 -1.27    0      0   0.69   0.19
+2481  (2, 4)    12    0.4   0.0   3.0  6  2.0  9.000000e+09  0.25    0.6  26.86 -1.12   24.07    4.52      32  71.88   8.00  29.06  2.18 -2.10 -1.56    0      0   0.70   0.20
+2562  (2, 4)    12    0.4   0.0   5.0  6  2.0  9.000000e+09  0.25    0.6  26.58 -1.48   17.98    4.38      38  71.05   8.81  30.30  1.73 -2.48 -2.19    0      0   0.92   0.25
+2319  (2, 4)    12    0.2   0.0   3.0  6  2.0  9.000000e+09  0.25    0.6  26.52 -1.12   23.77    4.47      32  68.75   8.15  28.78  2.07 -2.10 -1.51    0      0   0.71   0.20
+2644  (2, 4)    18    0.2   0.0   3.0  6  2.0  9.000000e+09  0.40    0.6  26.42 -1.12   23.62    4.55      23  82.61  10.07  27.56  2.25 -1.57 -1.15    0      0   0.63   0.18
+2806  (2, 4)    18    0.4   0.0   3.0  6  2.0  9.000000e+09  0.40    0.6  26.42 -1.12   23.62    4.55      23  82.61  10.07  27.56  2.25 -1.57 -1.15    0      0   0.63   0.18
+
+CHOSEN BY THE RULE IN SPEC.md, per venue set (safe together with all neighbours): 1964 candidates
+      near_median  near_worst  near_n  venues  look  enter  exit  hold  k  lev          trim    im  delta   cagr    dd  calmar  sharpe  trades    win  days   fund   gap  fees  slip  liq  trims  slots  gross
+1470        20.90       12.54       7  (2, 4)     6    0.4   0.0   3.0  8  2.0  9.000000e+09  0.25    0.6  21.03 -0.89   23.58    4.49      51  58.82  7.75  23.82  1.88 -2.51 -1.61    0      0   1.08   0.23
+1471        20.76       12.07       8  (2, 4)     6    0.4   0.0   3.0  8  2.0  9.000000e+09  0.40    0.6  20.99 -0.86   24.33    4.56      45  68.89  7.28  23.05  2.15 -2.26 -1.45    0      0   0.90   0.20
+1690        20.76       12.39       8  (2, 4)    12    0.4   0.0   3.0  8  2.0  9.000000e+09  0.25    0.6  20.81 -0.86   24.12    4.68      35  68.57  9.15  22.26  1.90 -1.68 -1.14    0      0   0.88   0.18
+20           4.87        1.87       8  (0, 2)     6    0.2   0.0   3.0  4  2.0  1.500000e+00  0.25    0.6   5.12 -1.36    3.76    1.33      64  59.38  3.99   7.85  2.64 -2.55 -2.47    0      1   0.70   0.34
+75           4.24        2.18       9  (0, 2)     6    0.2   0.0   5.0  4  1.5  9.000000e+09  0.40    0.6   5.19 -1.13    4.61    1.59      71  60.56  4.56   7.59  2.35 -2.15 -2.39    0      0   0.89   0.34
+294          4.22        2.45      11  (0, 2)    12    0.2   0.0   5.0  4  1.5  1.500000e+00  0.40    0.6   4.69 -1.11    4.21    1.57      47  65.96  5.21   6.41  1.44 -1.42 -1.51    0      1   0.67   0.25
+1165         1.72        0.28       8  (2, 3)    18    0.2   0.0   5.0  8  1.0  9.000000e+09  0.40    0.6   1.91 -1.39    1.37    1.09      53  52.83  6.33   5.89 -1.68 -1.29 -0.86    0      0   0.92   0.12
+877          1.61        0.74       9  (2, 3)    12    0.2   0.0   3.0  8  1.0  9.000000e+09  0.40    0.6   1.88 -1.35    1.39    1.06      47  53.19  7.00   5.66 -1.86 -1.12 -0.69    0      0   0.90   0.11
+1044         1.58        0.42       8  (2, 3)    12    0.4   0.0   5.0  8  1.0  9.000000e+09  0.25    0.6   1.58 -1.35    1.17    0.86      64  48.44  5.66   6.10 -1.81 -1.52 -1.06    0      0   0.99   0.12

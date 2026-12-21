@@ -1,0 +1,28 @@
+dropped, not the same asset: [('SNDK', 'BY', 'BN')]
+2025-04-10 08:00 C series compared 450 changed 0 []
+2025-04-10 08:00 H series compared 450 changed 0 []
+2025-04-10 08:00 L series compared 450 changed 0 []
+2025-04-10 08:00 F series compared 450 changed 0 []
+2025-04-10 08:00 LIQ series compared 450 changed 0 []
+2025-04-10 08:00 account identical up to the cut: True
+dropped, not the same asset: [('MET', 'BY', 'HL'), ('MON', 'BN', 'HL'), ('XPL', 'LT', 'HL'), ('XPL', 'BY', 'HL'), ('XPL', 'BN', 'HL')]
+2025-10-11 00:00 C series compared 689 changed 0 []
+2025-10-11 00:00 H series compared 689 changed 0 []
+2025-10-11 00:00 L series compared 689 changed 0 []
+2025-10-11 00:00 F series compared 689 changed 0 []
+2025-10-11 00:00 LIQ series compared 689 changed 0 []
+   only in one build: MET BY
+   only in one build: MON BN
+   only in one build: XPL LT
+   only in one build: XPL BY
+   only in one build: XPL BN
+2025-10-11 00:00 account identical up to the cut: True
+dropped, not the same asset: [('MEGA', 'BY', 'HL')]
+2025-12-20 16:00 C series compared 841 changed 0 []
+2025-12-20 16:00 H series compared 841 changed 0 []
+2025-12-20 16:00 L series compared 841 changed 0 []
+2025-12-20 16:00 F series compared 841 changed 0 []
+2025-12-20 16:00 LIQ series compared 841 changed 0 []
+   only in one build: MEGA BY
+2025-12-20 16:00 account identical up to the cut: True
+LOOK-AHEAD CHECK PASS

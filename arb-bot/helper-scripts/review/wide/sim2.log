@@ -1,0 +1,24 @@
+2026 base                   fills  79 won 86% gross $  1636 worst $  -30 moves 198938 median s 23
+2026 third of exit trades   fills  77 won 83% gross $  1510 worst $  -29 moves 198938 median s 39
+2026 tenth of exit trades   fills  74 won 84% gross $  1409 worst $  -28 moves 198938 median s 124
+2026 worst exit price       fills  79 won 84% gross $  1295 worst $  -38 moves 198938 median s 23
+2026 third+worst            fills  77 won 75% gross $   931 worst $  -56 moves 198938 median s 39
+2026 patience 60s           fills  80 won 86% gross $  1675 worst $  -30 moves 198938 median s 26
+2026 ex wait 3s             fills  78 won 86% gross $  1573 worst $  -30 moves 198938 median s 28
+2026 ref 0.3s later         fills  85 won 74% gross $  1231 worst $  -85 moves 198812 median s 17
+2026 ref 0.3s earlier       fills  80 won 91% gross $  1789 worst $  -32 moves 198670 median s 26
+2026 ref .6 later           fills  94 won 72% gross $   930 worst $  -61 moves 198858 median s 15
+2026 fills>=10              fills  79 won 86% gross $  1609 worst $  -30 moves 198938 median s 23
+2026 slip0                  fills  79 won 89% gross $  1956 worst $  -28 moves 198938 median s 23
+2025 base                   fills  79 won 96% gross $  2599 worst $  -68 moves 247320 median s 15
+2025 third of exit trades   fills  78 won 95% gross $  2551 worst $  -73 moves 247320 median s 32
+2025 tenth of exit trades   fills  77 won 94% gross $  2437 worst $ -136 moves 247320 median s 84
+2025 worst exit price       fills  79 won 94% gross $  2326 worst $  -70 moves 247320 median s 15
+2025 third+worst            fills  78 won 94% gross $  2153 worst $  -75 moves 247320 median s 32
+2025 patience 60s           fills  79 won 96% gross $  2626 worst $  -68 moves 247320 median s 15
+2025 ex wait 3s             fills  79 won 95% gross $  2614 worst $  -28 moves 247320 median s 17
+2025 ref 0.3s later         fills  85 won 95% gross $  2308 worst $ -419 moves 247182 median s 15
+2025 ref 0.3s earlier       fills  80 won 95% gross $  2868 worst $  -29 moves 246974 median s 15
+2025 ref .6 later           fills  84 won 93% gross $  2285 worst $ -385 moves 247270 median s 13
+2025 fills>=10              fills  79 won 96% gross $  2599 worst $  -68 moves 247320 median s 15
+2025 slip0                  fills  79 won 96% gross $  3017 worst $  -62 moves 247320 median s 15

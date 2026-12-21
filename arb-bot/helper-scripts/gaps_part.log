@@ -1,0 +1,30 @@
+0.67 hours, 2400 samples, longest pause 1.0s
+pairs watched 1315 | pairs where a gap beat all costs for at least 1 second 46
+       trades  win  seen_bps  got_bps  mean_bps     usd   secs   pnl
+pair                                                                
+AS-BY      22  0.0     20.37   -48.14   -108.65   16.76   13.0 -4.71
+AS-HL       9  0.0      9.91   -35.57    -47.03   96.60    3.0 -6.46
+AS-LT       2  0.0     35.92   -46.20    -46.20   22.82  290.0 -0.17
+BY-HL      26  0.0     11.07   -26.15    -29.41   52.48    6.0 -6.08
+HL-LT       8  0.0      6.15   -11.05    -26.77  134.38    3.5 -4.01
+all: 67 trades, $-21.44 in 0.7 h = $-772.32 a day at up to $1000 a leg, best coin share -93809.67
+                n   seen    bps     usd   secs   pnl
+coin     pair                                       
+CYS      AS-BY  1  23.32 -19.07    0.05    2.0 -0.00
+ZORA     AS-BY  1   8.51 -60.13    0.04    3.0 -0.00
+SNXX     BY-HL  1  15.23  -8.91    4.38  275.0 -0.00
+BLESS    AS-BY  1  15.63 -49.62    5.65    2.0 -0.03
+PIEVERSE AS-BY  1   9.00 -27.76   14.95   12.0 -0.04
+ARB      HL-LT  1   9.13 -10.77   48.02    2.0 -0.05
+TRUMP    HL-LT  1   8.30 -11.11   59.98    4.0 -0.07
+FOLKS    AS-LT  1  35.36 -66.42   12.77  577.0 -0.08
+EVAA     AS-LT  1  36.48 -25.98   32.87    3.0 -0.09
+ARB      BY-HL  1   2.12 -18.23   48.02    2.0 -0.09
+MORPHO   BY-HL  2   6.14 -28.85   16.80    3.5 -0.09
+EVAA     AS-BY  1  29.33 -31.55   32.87    2.0 -0.10
+ZORA     AS-HL  2  35.64 -50.97  136.72    2.5 -1.23
+INIT     BY-HL  8  12.35 -28.94   50.72   12.0 -1.30
+BTW      AS-BY  5   8.97 -26.19   91.71   88.0 -1.59
+ZORA     BY-HL  6  10.19 -39.38   84.99    7.0 -1.68
+XTEN     HL-LT  1   3.45 -80.55  275.19    2.0 -2.22
+RESOLV   AS-HL  1   9.91 -76.82  400.00    2.0 -3.07

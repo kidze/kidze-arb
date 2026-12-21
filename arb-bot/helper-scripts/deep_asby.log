@@ -1,0 +1,25 @@
+16:55:57 50 of 549 failures 11
+16:56:12 100 of 549 failures 11
+16:56:45 150 of 549 failures 11
+16:57:13 200 of 549 failures 11
+16:57:55 250 of 549 failures 11
+16:58:03 300 of 549 failures 11
+16:58:10 350 of 549 failures 11
+16:58:33 400 of 549 failures 11
+16:58:48 450 of 549 failures 11
+16:59:12 500 of 549 failures 11
+DONE
+  deep
+  failures
+  11
+  BY WLDUSDT deep: RuntimeError('BY WLDUSDT svc error: Get kline failed')
+  BY IPUSDT deep: RuntimeError('BY IPUSDT svc error: Get kline failed')
+  BY POLUSDT deep: RuntimeError('BY POLUSDT svc error: Get kline failed')
+  BY AI16ZUSDT deep: RuntimeError('BY AI16ZUSDT svc error: Get kline failed')
+  BY ZKUSDT deep: RuntimeError('BY ZKUSDT svc error: Get kline failed')
+  BY LAUNCHCOINUSDT deep: RuntimeError('BY LAUNCHCOINUSDT svc error: Get kline failed')
+  BY ZENUSDT deep: RuntimeError('BY ZENUSDT svc error: Get kline failed')
+  BY SANDUSDT deep: RuntimeError('BY SANDUSDT svc error: Get kline failed')
+  BY MAVIAUSDT deep: RuntimeError('BY MAVIAUSDT svc error: Get kline failed')
+  BY GMTUSDT deep: RuntimeError('BY GMTUSDT svc error: Get kline failed')
+  BY PROMPTUSDT deep: RuntimeError('BY PROMPTUSDT svc error: Get kline failed')

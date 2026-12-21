@@ -1,0 +1,1 @@
+L="$1"; D="$L/tardis/hlperp"; mkdir -p "$D"; for m in $(seq -w 1 12); do for y in 2025 2026; do f="$D/$y-$m-01.csv.gz"; [ -s "$f" ] || { curl -s -L -f -m 600 --retry 3 -A "Mozilla/5.0" "https://datasets.tardis.dev/v1/hyperliquid/trades/$y/$m/01/PERPETUALS.csv.gz" -o "$f.part" && mv "$f.part" "$f"; }; done; done; ls "$D" | grep -c "gz$"; du -sm "$D" | cut -f1

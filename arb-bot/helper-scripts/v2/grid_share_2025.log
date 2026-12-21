@@ -1,0 +1,10 @@
+2025, 421 coin days with jumps, net dollars in 12 days on $10,000 (101 s)
+speed                                                                                                           as planned (orders follow after 0.5 s)  1 s, slippage 0.15%  everything slow (2 s, slippage 0.2%)  worst of the three  fills   won  moves a day  worst day  first 6 days  last 6 days
+setting                                                                                                                                                                                                                                                                                              
+{"X": 0.03, "near": 0.01, "far": 0.005, "share": 0.5, "layers": [{}, {"X": 0.05, "near": 0.01, "far": 0.02}]}                                   3685.0               3464.0                                3240.0              3240.0     99  0.93      22901.0     -363.0        1650.0       2036.0
+{"X": 0.03, "near": 0.01, "far": 0.005, "share": 0.33, "layers": [{}, {"X": 0.05, "near": 0.01, "far": 0.02}]}                                  3646.0               3433.0                                3217.0              3217.0     99  0.93      22901.0     -364.0        1630.0       2016.0
+{"X": 0.03, "near": 0.01, "far": 0.005, "share": 0.33}                                                                                          2303.0               2095.0                                1998.0              1998.0     79  0.94      17584.0     -331.0        1217.0       1086.0
+
+real	1m41.742s
+user	0m0.015s
+sys	0m0.000s

@@ -1,0 +1,67 @@
+16:54:31 specs 52 tick snapshot ok; pools with ticks 46
+16:54:32 stats {'samples': 0, 'stale': 0, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 30 429 0 err 0 last_block 0
+16:55:32 stats {'samples': 110, 'stale': 1, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 144 429 0 err 0 last_block 535032367
+16:56:33 stats {'samples': 220, 'stale': 1, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 260 429 0 err 0 last_block 535032582
+16:57:33 stats {'samples': 328, 'stale': 3, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 376 429 0 err 0 last_block 535032802
+16:58:34 stats {'samples': 438, 'stale': 3, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 492 429 0 err 0 last_block 535033015
+16:59:34 stats {'samples': 546, 'stale': 5, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 608 429 0 err 0 last_block 535033230
+17:00:35 stats {'samples': 656, 'stale': 5, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 724 429 0 err 0 last_block 535033454
+17:01:35 stats {'samples': 763, 'stale': 8, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 840 429 0 err 0 last_block 535033674
+17:02:36 stats {'samples': 871, 'stale': 10, 'fail': 0, 'live_pos': 0, 'live_checks': 0} req 956 429 0 err 0 last_block 535033890
+17:02:49 LIVE CHECK {'block': 535033933, 'pair': 'USDC/USDT', 'A': 'camv3:0', 'B': 'univ3:100', 'start': 'USDC', 'size_usd': 4603.408651211567, 'gross_formula': 0.792374004630363, 'gas_usd': 0.0108967197729512, 'q1': 4603106937, 'q2': 4601967983, 'f1': 4603106943.261053, 'f2': 4601967989.688781, 'quoter_gross_usd': 0.7923672977881081, 'hi': None, 'crossed': 4, 'mapend': False}
+17:03:36 stats {'samples': 980, 'stale': 11, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1074 429 0 err 0 last_block 535034113
+17:04:37 stats {'samples': 1090, 'stale': 11, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1189 429 0 err 0 last_block 535034338
+17:05:37 stats {'samples': 1199, 'stale': 12, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1304 429 0 err 0 last_block 535034556
+17:06:38 stats {'samples': 1308, 'stale': 13, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1420 429 0 err 0 last_block 535034759
+17:07:38 stats {'samples': 1417, 'stale': 14, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1536 429 0 err 0 last_block 535034971
+17:08:39 stats {'samples': 1527, 'stale': 14, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1652 429 0 err 0 last_block 535035181
+17:09:39 stats {'samples': 1637, 'stale': 14, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1768 429 0 err 0 last_block 535035382
+17:10:40 stats {'samples': 1746, 'stale': 15, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 1884 429 0 err 0 last_block 535035593
+17:11:40 stats {'samples': 1856, 'stale': 15, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2000 429 0 err 0 last_block 535035795
+17:12:41 stats {'samples': 1965, 'stale': 16, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2116 429 0 err 0 last_block 535035988
+17:13:41 stats {'samples': 2074, 'stale': 17, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2232 429 0 err 0 last_block 535036186
+17:14:42 stats {'samples': 2184, 'stale': 17, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2346 429 0 err 0 last_block 535036380
+17:15:42 stats {'samples': 2290, 'stale': 21, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2462 429 0 err 0 last_block 535036592
+17:16:43 stats {'samples': 2400, 'stale': 21, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2578 429 0 err 0 last_block 535036781
+17:17:43 stats {'samples': 2509, 'stale': 22, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2694 429 0 err 0 last_block 535036974
+17:18:44 stats {'samples': 2618, 'stale': 23, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2810 429 0 err 0 last_block 535037181
+17:19:44 stats {'samples': 2726, 'stale': 25, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 2926 429 0 err 0 last_block 535037376
+17:20:45 stats {'samples': 2835, 'stale': 26, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3042 429 0 err 0 last_block 535037582
+17:21:45 stats {'samples': 2945, 'stale': 26, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3158 429 0 err 0 last_block 535037783
+17:22:46 stats {'samples': 3055, 'stale': 26, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3274 429 0 err 0 last_block 535037977
+17:23:46 stats {'samples': 3164, 'stale': 27, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3389 429 0 err 0 last_block 535038175
+17:24:47 stats {'samples': 3272, 'stale': 29, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3504 429 0 err 0 last_block 535038390
+17:25:47 stats {'samples': 3381, 'stale': 30, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3620 429 0 err 0 last_block 535038596
+17:26:48 stats {'samples': 3483, 'stale': 38, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3737 429 1 err 0 last_block 535038788
+17:27:48 stats {'samples': 3593, 'stale': 38, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3853 429 1 err 0 last_block 535038983
+17:28:49 stats {'samples': 3700, 'stale': 41, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 3969 429 1 err 0 last_block 535039182
+17:29:49 stats {'samples': 3808, 'stale': 43, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4085 429 1 err 0 last_block 535039371
+17:30:50 stats {'samples': 3914, 'stale': 47, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4201 429 1 err 0 last_block 535039595
+17:31:50 stats {'samples': 4023, 'stale': 48, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4317 429 1 err 0 last_block 535039816
+17:32:51 stats {'samples': 4131, 'stale': 50, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4433 429 1 err 0 last_block 535040016
+17:33:51 stats {'samples': 4240, 'stale': 51, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4547 429 1 err 0 last_block 535040216
+17:34:52 stats {'samples': 4348, 'stale': 53, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4663 429 1 err 0 last_block 535040413
+17:35:52 stats {'samples': 4458, 'stale': 53, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4779 429 1 err 0 last_block 535040630
+17:36:53 stats {'samples': 4565, 'stale': 56, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 4895 429 1 err 0 last_block 535040851
+17:37:53 stats {'samples': 4675, 'stale': 56, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5011 429 1 err 0 last_block 535041071
+17:38:54 stats {'samples': 4784, 'stale': 57, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5127 429 1 err 0 last_block 535041291
+17:39:54 stats {'samples': 4892, 'stale': 59, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5243 429 1 err 0 last_block 535041507
+17:40:55 stats {'samples': 5000, 'stale': 61, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5359 429 1 err 0 last_block 535041724
+17:41:55 stats {'samples': 5109, 'stale': 62, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5475 429 1 err 0 last_block 535041925
+17:42:56 stats {'samples': 5218, 'stale': 63, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5590 429 1 err 0 last_block 535042131
+17:43:56 stats {'samples': 5325, 'stale': 66, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5705 429 1 err 0 last_block 535042333
+17:44:57 stats {'samples': 5435, 'stale': 66, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5821 429 1 err 0 last_block 535042537
+17:45:57 stats {'samples': 5545, 'stale': 66, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 5937 429 1 err 0 last_block 535042746
+17:46:58 stats {'samples': 5655, 'stale': 66, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6053 429 1 err 0 last_block 535042960
+17:47:58 stats {'samples': 5763, 'stale': 68, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6169 429 1 err 0 last_block 535043173
+17:48:59 stats {'samples': 5872, 'stale': 69, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6285 429 1 err 0 last_block 535043374
+17:49:59 stats {'samples': 5982, 'stale': 69, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6401 429 1 err 0 last_block 535043583
+17:51:00 stats {'samples': 6091, 'stale': 70, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6517 429 1 err 0 last_block 535043779
+17:52:00 stats {'samples': 6201, 'stale': 70, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6633 429 1 err 0 last_block 535043974
+17:53:01 stats {'samples': 6309, 'stale': 72, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6747 429 1 err 0 last_block 535044184
+17:54:01 stats {'samples': 6417, 'stale': 74, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6863 429 1 err 0 last_block 535044379
+17:55:02 stats {'samples': 6527, 'stale': 74, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 6979 429 1 err 0 last_block 535044589
+17:56:02 stats {'samples': 6637, 'stale': 74, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 7095 429 1 err 0 last_block 535044795
+17:56:40 FINAL stats {'samples': 6690, 'stale': 74, 'fail': 0, 'live_pos': 1, 'live_checks': 1} req 7152 429 1 err 0
+17:56:50 end tickmap saved
+17:56:50 DONE

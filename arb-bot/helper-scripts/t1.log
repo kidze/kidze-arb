@@ -1,0 +1,14 @@
+pass test_funding_by_hand
+pass test_gap_by_hand
+pass test_losing_side
+pass test_no_gain_at_the_open
+pass test_liquidation
+pass test_stop_on_both
+pass test_stop_on_one_venue_only
+pass test_lucky_spike_is_not_booked
+pass test_trim_by_hand
+pass test_trim_survives_a_squeeze
+pass test_needs_cash_on_both_venues
+pass test_money_is_conserved
+pass test_no_look_ahead
+tests exit 0
