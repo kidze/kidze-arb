@@ -360,3 +360,43 @@ Per trade (2026, planned to slow): a winner brings $34 to $40 on a $2,000 order,
 later, -$3.37. The losing case in small, booked as the test books it. It showed one thing the test and the paper book leave out: order prices are not rounded to the exchange's price steps. Today 5 of 101 coins
 have a step above 0.1% of the price (NOT 0.38%, MEME 0.30%, W, EIGEN, GALA); in the tested trades such coins gave 1 fill of about 160, worth $1, so the figures stand. A real version must round each order away
 from the market to the coin's step. The same morning one feed fell silent once: all 392 orders were taken away and placed again (as designed; 784 requests).
+
+# Version 3: the exchange holds margin for waiting orders (rules written 01:15 on 2026-12-22, before any version-3 result of 2025 or 2026 was looked at)
+
+**What was wrong with versions 1 and 2.** Both let 392 orders of $2,000 wait on a $10,000 account and counted money only when an order was hit ("at most five positions"). This sheet listed "whether the
+exchange cancels an order the cash does not cover" among the things only real orders can show. It can be seen without an order, in public account data, and the answer is worse than assumed:
+**Hyperliquid holds margin for a waiting order exactly as for a position, from the moment the order is placed.** Per coin: margin = the larger of |position + all waiting buy orders| and
+|position - all waiting sell orders|, each order at its own price, divided by the leverage set for that coin. The sum over all coins must stay under the account's value, or a new order is refused
+("Insufficient margin to place order"). Orders far from the market count in full. A buy and a sell order of one coin cost only the larger side.
+
+Checked on 22 December against accounts that run this very idea (found among the resting buyers of the NOT wick of 21 December): one keeps 268 far orders of about $25 on 134 coins and the exchange holds
+$2,846 for them; the formula gives $2,846. Another keeps 354 orders of $12 on 177 coins: held $530, formula $530. For three large accounts the exchange's own "available to trade" on ETH, ETH and ZEC equals
+the formula to the dollar (20,103; -4,946; -3,737).
+
+**What follows.** Version 2's orders need $392,000 of margin at leverage 1, or about $77,000 with every coin at its highest leverage. On $10,000 the exchange refuses all but the first few. Every version-1
+and version-2 money figure in this sheet (the tables above, "30 to 60% a year", "$10,000 tested, $5,000 the least") describes an account that cannot exist, and is withdrawn. The paper runs of 20 and 21
+December had the same fault. What stays true: the wicks are real; three fills in four were filled in full (the sweeps are far larger than $2,000), so the result of a fill is close to proportional to the
+order's size; per dollar waiting the 3% order earned about twice as much as the 5% order (2025, planned speed: $2,784 from 74 fills against $1,338 from 20).
+
+**Rules of version 3** (what is not named here is unchanged from version 2: the fair price, the way out, the safety rule, the three speeds, the fees)
+1. One order a side on every coin of the list (over $200,000 a day on Hyperliquid, a partner on Bybit, shared margin allowed), 3% from the fair price. No 5% order.
+2. Size: the orders of one side are together worth the account. Each order = account value / number of coins, set at the start and once a day (about $70 to $100 on $10,000). If every order of one side is
+   hit at once the positions are worth the account and no more: the same worst case as version 2's five positions.
+3. Leverage setting 3 on every coin (the coin's highest if that is lower). The exchange then holds about a third of the account for the orders, so in ordinary running the margin rule stops nothing. The bot
+   applies the exchange's formula before every order and again when an order is hit, and counts every refusal.
+4. Band: the order is moved when the fair price has come 1% closer. How far it may drift away before it is moved (1%, 2% or 3%) is chosen on 2025, by the worst of the three speeds after requests.
+5. The exchange's own rules, as its documents state them: a price is rounded to the coin's step, away from the market (at most 5 significant figures and 6 minus the size decimals); sizes in whole lots; no
+   order under $10; a post-only order is refused if it would trade against the best bid or ask; no orders in a coin that stands at the exchange's open-interest cap; funding is paid or received at each full
+   hour on open positions.
+6. The exchange's cancel-all timer: set 5 minutes ahead and renewed every 150 seconds (576 requests a day). If the bot cannot reach the exchange, its orders stay in force until the timer's time, can be hit
+   like any order, and a position found afterwards is closed by the rules. The exchange fires the timer at most 10 times a day; after the tenth, no orders until midnight UTC.
+7. Emergency brake, the same share of the account as before: 2% lost in an hour = no orders for an hour, 5% in a day = none until midnight UTC ($200 and $500). New: the account 35% under its highest value
+   closes the book for good.
+8. Requests: every order placed, moved or taken away and every timer renewal costs $0.0005 beyond the free ones (10,000 once, then one per dollar traded). They are counted on ALL coins of the list, hit or not.
+
+**The test** (research/wide3.py): the bot's own engine with these rules, all coins of a day in one $10,000 account, on the recorded first days of each month. 2025 chooses the band. 2026 is then read once
+with that band. The crash night of 10 October 2025 is replayed afterwards, as information. The recorded days are busier than ordinary days, so the yearly figure is taken from the ordinary days of the last
+two months, scaled to the order's size. The same test with the orders of one side worth 2 and 3 times the account is reported as information only; the bot runs at 1.
+
+**What decides.** Positive on 2026 after requests at all three speeds: the paper bot is built on these rules and run. Not positive: no paper run. The owner's bar is 20% a year; the report says plainly
+whether the ordinary-day figure reaches it.

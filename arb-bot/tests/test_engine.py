@@ -3,6 +3,7 @@ positions at once), brake, feed loss, a coin that leaves the list, a restart."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bot"))
 import engine as E
+E.ORDERS, E.SIZE, E.CASH = ((0.03, 0.01, 0.005), (0.05, 0.01, 0.02)), 2000.0, 10000.0     # version 2's settings, which these cases were checked by hand for; version 3's own rules: test_live_rules.py
 bad = 0
 
 
